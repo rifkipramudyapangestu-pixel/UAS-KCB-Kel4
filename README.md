@@ -5,7 +5,7 @@ Solusi **Machine Learning End-to-End (Unsupervised Learning — Customer Segment
 - **Mata Kuliah:** Kecerdasan Buatan (Semester 3 — D4 Teknologi Rekayasa Perangkat Lunak)
 - **Institusi:** Politeknik Negeri Cilacap
 - **Dosen Pengampu:** Adlan Nugroho, S.Kom., M.T.I.
-- **Status Proyek:** Tahap 1 **Selesai** · Tahap 2 **Sedang Berjalan** (dataset final sudah masuk ke `data/raw/`, tinggal review & push dokumentasi Tahap 2)
+- **Status Proyek:** Tahap 1, Tahap 2, Tahap 3A (EDA & Cleaning), dan Tahap 3B (Modeling & Export `.joblib`) **Selesai** → Siap masuk **Tahap 4 (REST API FastAPI — Hazel)** & **Tahap 5 (QA & Dokumentasi — Dea, Tatag, Afdila)**
 - **Acuan Tugas:** [CBL_AI_2026_TRPL.docx](CBL_AI_2026_TRPL.docx)
 - **Panduan Pengerjaan Step-by-Step & Referensi Kode:** [Implementation_Plan_UAS_KCB.docx](Implementation_Plan_UAS_KCB.docx)
 - **Dokumen PRD (Persyaratan, Kontrak Data/API & Pembagian Tugas):**
@@ -30,8 +30,8 @@ Solusi **Machine Learning End-to-End (Unsupervised Learning — Customer Segment
 
 - **Judul:** *Transaction History Dataset of a Digital Printing MSME (XYZ Print): May 2024 – October 2025*
 - **Penulis / Sumber:** Erna Erviana (2026) — Zenodo (`DOI: 10.5281/zenodo.20790646`)
-- **Lokasi File Mentah:** `data/raw/History Transaksi UMKM XYZ Print Mei 2025 - Oktober 2026.csv`
-- **Periode Data Aktual:** 2 Mei 2024 – 31 Oktober 2025 (8.808 baris transaksi, 5.547 faktur, 2.194 pelanggan unik, mata uang IDR)
+- **Lokasi File Mentah:** `data/raw/transaksi_umkm_xyz_print_2024_05_2025_10.csv`
+- **Periode Data Aktual:** 2 Mei 2024 – 31 Oktober 2025 (8.808 baris mentah → 7.898 baris valid, 5.545 faktur, 2.194 pelanggan unik, omzet Rp 909,04 juta)
 - **Kamus Data Lengkap:** [data/data_dictionary.md](data/data_dictionary.md)
 
 ---

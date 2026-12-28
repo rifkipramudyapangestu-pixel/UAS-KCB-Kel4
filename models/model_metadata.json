@@ -1,0 +1,147 @@
+{
+  "model_name": "KMeans RFM Customer Segmentation — UMKM XYZ Print",
+  "model_version": "1.0.0",
+  "trained_at": "2026-12-28T20:27:52+07:00",
+  "dataset_source": "Zenodo DOI: 10.5281/zenodo.20790646 (May 2024 - Oct 2025)",
+  "raw_dataset_file": "data/raw/transaksi_umkm_xyz_print_2024_05_2025_10.csv",
+  "feature_columns": [
+    "recency_days",
+    "frequency",
+    "monetary_idr"
+  ],
+  "preprocessing_strategy": "Selective log1p (frequency & monetary_idr only; recency_days raw) + StandardScaler",
+  "n_clusters": 4,
+  "n_training_customers": 2194,
+  "metrics": {
+    "silhouette_score": 0.3493,
+    "davies_bouldin_index": 0.9264,
+    "calinski_harabasz_score": 1503.59,
+    "pca_2d_explained_variance_pct": 89.83
+  },
+  "clusters": {
+    "1": {
+      "segment_name": "VIP / B2B Loyal",
+      "description": "Pelanggan bernilai tertinggi dengan frekuensi repeat order sangat tinggi, belanja jutaan Rupiah, dan transaksi terbaru aktif.",
+      "recommended_action": "Berikan skema harga grosir bertingkat, jalur prioritas antrean cetak, termin pembayaran fleksibel, dan PIC WhatsApp khusus.",
+      "customer_count": 139,
+      "customer_share_pct": 6.3,
+      "revenue_idr": 485540630.0,
+      "revenue_share_pct": 53.4,
+      "top_categories": [
+        {
+          "category": "Banner & Large Format",
+          "count": 98,
+          "share_pct": 70.5
+        },
+        {
+          "category": "Stiker & Label",
+          "count": 19,
+          "share_pct": 13.7
+        },
+        {
+          "category": "Cetak Dokumen & Kertas A3",
+          "count": 10,
+          "share_pct": 7.2
+        }
+      ],
+      "centroid_summary": {
+        "median_recency_days": 49,
+        "median_frequency": 10,
+        "median_monetary_idr": 1414000.0
+      }
+    },
+    "2": {
+      "segment_name": "Pelanggan Aktif Reguler",
+      "description": "Pelanggan yang aktif bertransaksi ulang (repeat buyer) dengan nilai belanja menengah dan frekuensi stabil.",
+      "recommended_action": "Tawarkan paket bundling cetak banner/stiker + gratis jasa desain atau mata ayam, serta kartu poin loyalti cetak.",
+      "customer_count": 561,
+      "customer_share_pct": 25.6,
+      "revenue_idr": 255335140.0,
+      "revenue_share_pct": 28.1,
+      "top_categories": [
+        {
+          "category": "Banner & Large Format",
+          "count": 374,
+          "share_pct": 66.7
+        },
+        {
+          "category": "Stiker & Label",
+          "count": 69,
+          "share_pct": 12.3
+        },
+        {
+          "category": "Cetak Dokumen & Kertas A3",
+          "count": 58,
+          "share_pct": 10.3
+        }
+      ],
+      "centroid_summary": {
+        "median_recency_days": 98,
+        "median_frequency": 3,
+        "median_monetary_idr": 300000.0
+      }
+    },
+    "0": {
+      "segment_name": "Pelanggan Baru / Potensial",
+      "description": "Pelanggan yang relatif baru bertransaksi (umumnya 1 kali order) dengan nominal kecil–menengah dan berpotensi dikonversi menjadi repeat buyer.",
+      "recommended_action": "Kirim voucher diskon 10% untuk pemesanan kedua yang berlaku 30 hari disertai katalog layanan cetak lengkap via WhatsApp.",
+      "customer_count": 765,
+      "customer_share_pct": 34.9,
+      "revenue_idr": 50546710.0,
+      "revenue_share_pct": 5.6,
+      "top_categories": [
+        {
+          "category": "Banner & Large Format",
+          "count": 397,
+          "share_pct": 51.9
+        },
+        {
+          "category": "Stiker & Label",
+          "count": 138,
+          "share_pct": 18.0
+        },
+        {
+          "category": "Cetak Dokumen & Kertas A3",
+          "count": 135,
+          "share_pct": 17.6
+        }
+      ],
+      "centroid_summary": {
+        "median_recency_days": 108,
+        "median_frequency": 1,
+        "median_monetary_idr": 55000.0
+      }
+    },
+    "3": {
+      "segment_name": "Pelanggan Pasif / At-Risk",
+      "description": "Pelanggan lama yang sudah berbulan-bulan (hampir 1 tahun) tidak kembali bertransaksi dan mayoritas baru memesan 1 kali.",
+      "recommended_action": "Jalankan kampanye win-back melalui broadcast WhatsApp dengan promo cetak musiman (spanduk event, stiker label, kalender) berbatas waktu.",
+      "customer_count": 729,
+      "customer_share_pct": 33.2,
+      "revenue_idr": 117619602.0,
+      "revenue_share_pct": 12.9,
+      "top_categories": [
+        {
+          "category": "Banner & Large Format",
+          "count": 446,
+          "share_pct": 61.2
+        },
+        {
+          "category": "Stiker & Label",
+          "count": 95,
+          "share_pct": 13.0
+        },
+        {
+          "category": "Cetak Dokumen & Kertas A3",
+          "count": 83,
+          "share_pct": 11.4
+        }
+      ],
+      "centroid_summary": {
+        "median_recency_days": 343,
+        "median_frequency": 1,
+        "median_monetary_idr": 95000.0
+      }
+    }
+  }
+}
