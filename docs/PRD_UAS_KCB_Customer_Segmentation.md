@@ -16,7 +16,7 @@
 | **Acuan Penugasan** | `CBL_AI_2026_TRPL.docx` (Case Based Learning — Minggu 9 s.d. 15) |
 | **Repositori GitHub** | `https://github.com/rifkipramudyapangestu-pixel/UAS-KCB-Kel4.git` |
 | **Dataset Resmi** | *Transaction History Dataset of a Digital Printing MSME (XYZ Print): May 2024 – October 2025* (Zenodo DOI: `10.5281/zenodo.20790646`) |
-| **Status Saat Ini** | **Tahap 1 Selesai** (Setup `.venv` & Repo) · **Tahap 2 Sedang Berjalan** (Dataset final sudah dipilih & masuk ke `data/raw/`; finalisasi `data_dictionary.md`, PRD, & push ke `main` sebelum masuk Tahap 3) |
+| **Status Saat Ini** | **Tahap 1, 2, 3A (EDA & Cleaning), & 3B (Modeling & Export `.joblib`) Selesai** → Siap masuk **Tahap 4 (REST API FastAPI — Hazel)** & **Tahap 5 (QA & Dokumentasi)** |
 
 ### 1.1 Ringkasan Eksekutif
 Proyek ini bertujuan merancang, melatih, mengevaluasi, dan menyediakan layanan **Machine Learning end-to-end** berbasis **Unsupervised Learning (Clustering RFM)** untuk mengelompokkan pelanggan UMKM percetakan digital (*XYZ Print*) ke dalam segmen perilaku belanja yang jelas dan dapat ditindaklanjuti. Model terlatih tidak berhenti di Jupyter Notebook, melainkan diserialisasi dalam format `.joblib` dan disajikan sebagai layanan **REST API menggunakan FastAPI** yang dapat menerima data pelanggan baru dan mengembalikan hasil klaster beserta rekomendasi strategi promosi secara otomatis melalui dokumentasi interaktif `/docs`.
@@ -84,9 +84,9 @@ Berdasarkan hasil audit awal terhadap **8.808 baris transaksi** (5.547 faktur, 2
 ## 4. Spesifikasi Dataset & Kontrak Data
 
 ### 4.1 Identitas Dataset Terpilih
-- **File Mentah:** `data/raw/History Transaksi UMKM XYZ Print Mei 2025 - Oktober 2026.csv` (619.140 bytes, 8.808 baris, 8 kolom).
+- **File Mentah:** `data/raw/transaksi_umkm_xyz_print_2024_05_2025_10.csv` (619.140 bytes, 8.808 baris, 8 kolom; nama file distandarkan ke ASCII tanpa mengubah 1 byte pun isi data).
 - **Sumber Resmi:** Erna Erviana (2026), *Transaction History Dataset of a Digital Printing MSME (XYZ Print): May 2024 – October 2025*, Zenodo — `https://doi.org/10.5281/zenodo.20790646`.
-- **Aturan Immutability:** File di `data/raw/` **dilarang diubah secara manual**. Catatan perbedaan tahun pada nama file (`2025–2026`) dibanding isi kolom `Transaction At` (`2024-05-02` s.d. `2025-10-31`) sudah didokumentasikan secara transparan di `data/data_dictionary.md`.
+- **Aturan Immutability:** File di `data/raw/` **dilarang diubah isinya**. Riwayat koreksi nama file awal (`2025–2026`) ke periode aktual (`2024-05-02` s.d. `2025-10-31`) sudah didokumentasikan secara transparan di `data/data_dictionary.md`.
 
 ### 4.2 Aturan Data Cleaning Wajib (Diterapkan di Notebook)
 1. **Hapus kolom sampah `Unnamed: 7`** (8.782 missing values / 99,70%; hanya 26 tanda `'v'`).
@@ -130,7 +130,7 @@ flowchart LR
 ```
 
 ### 5.2 Persyaratan Pemodelan Machine Learning (Functional Requirements — ML)
-- **FR-ML-01 (Preprocessing Pipeline):** Seluruh transformasi fitur numerik RFM (`recency_days`, `frequency`, `monetary_idr`) wajib dibungkus di dalam `sklearn.pipeline.Pipeline` menggunakan `FunctionTransformer(np.log1p, validate=False)` + `StandardScaler()` agar inference di API 100% identik dengan saat training.
+- **FR-ML-01 (Preprocessing Pipeline):** Seluruh transformasi fitur numerik RFM (`recency_days`, `frequency`, `monetary_idr`) wajib dibungkus di dalam `sklearn.pipeline.Pipeline` yang 100% *pickle-safe* (`ColumnTransformer` dengan `FunctionTransformer(np.log1p)` khusus `frequency` & `monetary_idr`, `recency_days` passthrough + `StandardScaler()` — terbukti mengungguli `log1p` seluruh fitur pada Eksperimen Tahap 3B) agar inference di API 100% identik dengan saat training.
 - **FR-ML-02 (Eksperimen Encoding Kategorikal):** Untuk memenuhi butir *encoding* pada rubrik soal (hal. 3), lakukan eksperimen perbandingan antara:
   - **Skenario A (RFM Murni):** 3 fitur (`recency_days`, `frequency`, `monetary_idr`), vs
   - **Skenario B (RFM + `OneHotEncoder(dominant_category)`):** menggunakan `ColumnTransformer`.  
@@ -160,9 +160,10 @@ Role 2 **wajib** menghasilkan JSON dengan skema berikut agar Role 3 dapat langsu
   "feature_columns": ["recency_days", "frequency", "monetary_idr"],
   "n_clusters": 4,
   "metrics": {
-    "silhouette_score": 0.3439,
-    "davies_bouldin_index": 0.91,
-    "calinski_harabasz_score": 1450.0
+    "silhouette_score": 0.3493,
+    "davies_bouldin_index": 0.9264,
+    "calinski_harabasz_score": 1503.59,
+    "pca_2d_explained_variance_pct": 89.83
   },
   "clusters": {
     "0": {
@@ -333,10 +334,10 @@ Diselaraskan dengan jadwal resmi di `CBL_AI_2026_TRPL.docx` halaman 6:
 | Minggu | Fase / Tahapan | Target Milestone | PIC | Status |
 | :---: | :--- | :--- | :--- | :---: |
 | **Minggu 9** | Tahap 1 (Setup Proyek) | Struktur folder proyek, `.gitignore`, `.venv` lokal, `requirements.txt`, & inisiasi repo GitHub `UAS-KCB-Kel4` | **Rifki** (PM) | **Selesai** |
-| **Minggu 10** | Tahap 2 (Dataset & Perencanaan) | Dataset final (*XYZ Print*, Zenodo) sudah dipilih & dimasukkan ke `data/raw/`; **sisa tugas:** review & push `data_dictionary.md`, `README.md`, PRD, & `Implementation_Plan_UAS_KCB.docx` ke `main` | **Rifki** & **Afdila** (+ Semua) | **Sedang Berjalan** *(dataset di `data/raw/` selesai)* |
-| **Minggu 11** | Tahap 3A (EDA & Cleaning) | `01_eda_preprocessing.ipynb` & `data/processed/customers_rfm_clean.csv` lolos Handoff Gate 1; **Hazel** mulai skeleton `api/schemas.py` secara paralel | **Afdila** (+ **Hazel** paralel, **Tatag** review) | Belum |
-| **Minggu 12** | Tahap 3B (Modeling & Tuning) | `02_modeling_evaluation.ipynb`, komparasi 3 model, tuning `k`, PCA 2D, export `.joblib` & `model_metadata.json` lolos Handoff Gate 2 | **Rifki** (+ **Dea** segmen bisnis, **Tatag** review) | Belum |
-| **Minggu 13** | Tahap 4 (FastAPI Serving) | `api/*` lengkap, Swagger UI `/docs` jalan mulus, `examples/*.json` selesai lolos Handoff Gate 3 | **Hazel** (+ **Dea** uji awal) | Belum |
+| **Minggu 10** | Tahap 2 (Dataset & Perencanaan) | Dataset final (*XYZ Print*, Zenodo) di `data/raw/transaksi_umkm_xyz_print_2024_05_2025_10.csv`, `data_dictionary.md`, `README.md`, PRD, & `Implementation_Plan_UAS_KCB.docx` | **Rifki** & **Afdila** (+ Semua) | **Selesai** |
+| **Minggu 11** | Tahap 3A (EDA & Cleaning) | `01_eda_preprocessing.ipynb` & `data/processed/customers_rfm_clean.csv` lolos Handoff Gate 1 (PR #1 merged) | **Afdila** (+ **Tatag** review) | **Selesai** |
+| **Minggu 12** | Tahap 3B (Modeling & Tuning) | `02_modeling_evaluation.ipynb`, komparasi 3 skenario & 3 algoritma, tuning `k=2..8`, PCA 2D, export `.joblib` & `model_metadata.json` lolos Handoff Gate 2 | **Rifki** (+ **Dea** segmen bisnis, **Tatag** review) | **Selesai** *(siap PR #2)* |
+| **Minggu 13** | Tahap 4 (FastAPI Serving) | `api/*` lengkap, Swagger UI `/docs` jalan mulus, `examples/*.json` selesai lolos Handoff Gate 3 | **Hazel** (+ **Dea** uji awal) | **Berikutnya** |
 | **Minggu 14** | Tahap 5 (Testing, Docs & Gladi Resik) | `pytest` 100% PASS, `docs/api_test_evidence.md`, Laporan Akhir, Slide Presentasi, `qa_study_guide.md`, & simulasi Q&A tim | **Dea**, **Tatag**, **Afdila** & Semua | Belum |
 | **Minggu 14–15** | Presentasi & Pengumpulan Final | Presentasi tim, live demo `/docs`, sesi Q&A individu dengan dosen, & pengumpulan folder bukti dukung sebelum UAS | **Semua 5 Anggota** | Belum |
 
