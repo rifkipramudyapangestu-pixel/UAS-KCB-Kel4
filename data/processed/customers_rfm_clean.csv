@@ -1,0 +1,2195 @@
+customer_code,recency_days,frequency,monetary_idr,avg_order_value_idr,total_items_lines,dominant_category
+P0008,1,106,111979060.0,1056406.23,131,Banner & Large Format
+P0010,110,4,125000.0,31250.0,4,Banner & Large Format
+P0011,547,1,825000.0,825000.0,2,Banner & Large Format
+P0012,133,7,233000.0,33285.71,8,Stiker & Label
+P0016,113,26,2753630.0,105908.85,28,Banner & Large Format
+P0017,262,2,542950.0,271475.0,5,Banner & Large Format
+P0018,508,5,135000.0,27000.0,8,Cetak Dokumen & Kertas A3
+P0019,49,13,5149500.0,396115.38,13,Stiker & Label
+P0020,546,1,285000.0,285000.0,1,Merchandise & Stempel
+P0021,294,17,2782000.0,163647.06,26,Merchandise & Stempel
+P0022,284,3,2008250.0,669416.67,4,Banner & Large Format
+P0023,92,2,228000.0,114000.0,3,Cetak Dokumen & Kertas A3
+P0025,546,1,45000.0,45000.0,1,Merchandise & Stempel
+P0026,545,1,240000.0,240000.0,1,Cetak Dokumen & Kertas A3
+P0028,545,1,300000.0,300000.0,1,Merchandise & Stempel
+P0029,107,2,435000.0,217500.0,3,Banner & Large Format
+P0032,129,11,1387000.0,126090.91,21,Banner & Large Format
+P0033,56,12,1244500.0,103708.33,13,Banner & Large Format
+P0034,543,1,26000.0,26000.0,1,Stiker & Label
+P0035,26,22,4649900.0,211359.09,28,Stiker & Label
+P0036,199,3,265000.0,88333.33,8,Merchandise & Stempel
+P0037,543,1,26000.0,26000.0,1,Stiker & Label
+P0038,395,5,2190000.0,438000.0,6,Cetak Dokumen & Kertas A3
+P0039,542,1,75000.0,75000.0,2,Lainnya
+P0040,542,1,72800.0,72800.0,1,Banner & Large Format
+P0041,19,2,80000.0,40000.0,2,Banner & Large Format
+P0042,542,1,301100.0,301100.0,3,Banner & Large Format
+P0043,2,61,6750000.0,110655.74,73,Banner & Large Format
+P0045,123,10,900600.0,90060.0,18,Banner & Large Format
+P0046,541,1,64000.0,64000.0,2,Banner & Large Format
+P0047,91,32,2412600.0,75393.75,37,Banner & Large Format
+P0048,541,2,62400.0,31200.0,2,Banner & Large Format
+P0049,540,1,13000.0,13000.0,1,Stiker & Label
+P0050,30,55,8009285.0,145623.36,80,Stiker & Label
+P0051,273,6,540000.0,90000.0,11,Banner & Large Format
+P0052,164,12,877000.0,73083.33,27,Merchandise & Stempel
+P0053,175,3,560000.0,186666.67,8,Banner & Large Format
+P0054,539,1,13000.0,13000.0,1,Stiker & Label
+P0055,352,3,1246000.0,415333.33,8,Banner & Large Format
+P0056,501,2,234000.0,117000.0,2,Banner & Large Format
+P0057,539,1,100000.0,100000.0,3,Banner & Large Format
+P0058,41,13,1226800.0,94369.23,16,Banner & Large Format
+P0060,12,4,226000.0,56500.0,4,Banner & Large Format
+P0061,538,1,213000.0,213000.0,2,Banner & Large Format
+P0063,110,2,178000.0,89000.0,2,Banner & Large Format
+P0064,112,8,246000.0,30750.0,8,Banner & Large Format
+P0065,268,5,294000.0,58800.0,9,Jasa Desain
+P0066,538,1,26000.0,26000.0,1,Banner & Large Format
+P0067,3,36,4932000.0,137000.0,60,Banner & Large Format
+P0070,1,35,13150000.0,375714.29,86,"Foto, Kanvas & Akrilik"
+P0071,152,4,250330.0,62582.5,4,Stiker & Label
+P0073,7,34,3461700.0,101814.71,40,Banner & Large Format
+P0075,60,7,977000.0,139571.43,7,Banner & Large Format
+P0076,28,45,5198525.0,115522.78,48,Banner & Large Format
+P0080,517,3,2365000.0,788333.33,5,Cetak Dokumen & Kertas A3
+P0081,1,36,2397000.0,66583.33,39,Stiker & Label
+P0083,96,30,2078150.0,69271.67,37,Merchandise & Stempel
+P0084,405,4,1740000.0,435000.0,6,Merchandise & Stempel
+P0085,424,3,468000.0,156000.0,3,Banner & Large Format
+P0086,95,50,8568050.0,171361.0,75,Banner & Large Format
+P0088,36,35,5029900.0,143711.43,67,Banner & Large Format
+P0089,53,9,741000.0,82333.33,10,Merchandise & Stempel
+P0090,23,6,300000.0,50000.0,7,Banner & Large Format
+P0091,509,1,52000.0,52000.0,1,Banner & Large Format
+P0092,507,1,107400.0,107400.0,2,Banner & Large Format
+P0093,354,3,135000.0,45000.0,3,Banner & Large Format
+P0096,502,1,26000.0,26000.0,1,Banner & Large Format
+P0097,147,2,157000.0,78500.0,2,Banner & Large Format
+P0098,496,1,85000.0,85000.0,1,Cetak Dokumen & Kertas A3
+P0099,33,40,4461370.0,111534.25,56,Banner & Large Format
+P0100,494,2,159000.0,79500.0,3,Banner & Large Format
+P0101,28,2,116000.0,58000.0,4,Banner & Large Format
+P0102,495,1,300000.0,300000.0,2,Finishing & Aksesoris
+P0103,495,1,51000.0,51000.0,2,Banner & Large Format
+P0104,494,1,40000.0,40000.0,1,Stiker & Label
+P0106,494,1,35000.0,35000.0,1,Cetak Dokumen & Kertas A3
+P0107,47,25,5152000.0,206080.0,47,Merchandise & Stempel
+P0108,43,8,805000.0,100625.0,13,Cetak Dokumen & Kertas A3
+P0109,128,9,1725500.0,191722.22,16,Stiker & Label
+P0110,9,13,729500.0,56115.38,21,Stiker & Label
+P0111,492,3,363000.0,121000.0,5,Cetak Dokumen & Kertas A3
+P0112,57,15,2447895.0,163193.0,17,Merchandise & Stempel
+P0114,493,1,340000.0,340000.0,3,Cetak Dokumen & Kertas A3
+P0116,97,68,1209000.0,17779.41,71,Stiker & Label
+P0117,492,1,104000.0,104000.0,1,Stiker & Label
+P0119,88,4,203000.0,50750.0,6,Banner & Large Format
+P0120,4,4,360000.0,90000.0,9,Banner & Large Format
+P0121,491,1,78000.0,78000.0,1,Banner & Large Format
+P0122,490,2,168000.0,84000.0,3,Stiker & Label
+P0123,168,1,50000.0,50000.0,1,Stiker & Label
+P0124,469,3,267000.0,89000.0,6,Banner & Large Format
+P0125,454,2,322000.0,161000.0,6,Finishing & Aksesoris
+P0126,175,9,1017800.0,113088.89,9,Banner & Large Format
+P0127,490,1,20000.0,20000.0,1,Cetak Dokumen & Kertas A3
+P0128,490,1,13000.0,13000.0,1,Stiker & Label
+P0129,467,6,970000.0,161666.67,10,Finishing & Aksesoris
+P0130,2,23,4098350.0,178189.13,50,Banner & Large Format
+P0131,52,16,2513250.0,157078.12,23,Banner & Large Format
+P0132,441,4,574500.0,143625.0,7,Banner & Large Format
+P0135,488,1,50000.0,50000.0,1,Merchandise & Stempel
+P0136,203,5,162900.0,32580.0,6,Banner & Large Format
+P0137,53,3,159000.0,53000.0,3,Banner & Large Format
+P0138,159,8,497000.0,62125.0,12,Lainnya
+P0139,73,7,666575.0,95225.0,9,Banner & Large Format
+P0140,355,3,256000.0,85333.33,7,Banner & Large Format
+P0141,487,1,64000.0,64000.0,2,Banner & Large Format
+P0142,487,1,65000.0,65000.0,1,Stiker & Label
+P0143,161,3,420000.0,140000.0,5,Banner & Large Format
+P0144,487,1,10000.0,10000.0,1,Lainnya
+P0145,73,2,51000.0,25500.0,2,Banner & Large Format
+P0146,107,26,4738250.0,182240.38,41,Banner & Large Format
+P0147,487,1,175000.0,175000.0,2,Banner & Large Format
+P0148,486,1,78000.0,78000.0,1,Banner & Large Format
+P0149,486,1,45000.0,45000.0,2,Cetak Dokumen & Kertas A3
+P0150,208,15,2014000.0,134266.67,15,Stiker & Label
+P0151,486,1,80000.0,80000.0,3,Finishing & Aksesoris
+P0153,478,2,206800.0,103400.0,2,Stiker & Label
+P0154,135,4,517800.0,129450.0,4,Banner & Large Format
+P0155,315,7,302000.0,43142.86,7,Banner & Large Format
+P0156,485,1,187500.0,187500.0,1,Banner & Large Format
+P0157,485,1,77000.0,77000.0,2,Banner & Large Format
+P0158,485,1,20000.0,20000.0,1,Cetak Dokumen & Kertas A3
+P0159,484,1,175000.0,175000.0,2,Banner & Large Format
+P0160,114,2,280000.0,140000.0,6,Banner & Large Format
+P0161,246,2,157000.0,78500.0,4,Banner & Large Format
+P0162,177,3,190000.0,63333.33,3,Banner & Large Format
+P0163,53,5,1016500.0,203300.0,7,Banner & Large Format
+P0164,482,1,230000.0,230000.0,2,"Foto, Kanvas & Akrilik"
+P0165,482,1,42000.0,42000.0,2,Finishing & Aksesoris
+P0166,481,2,161000.0,80500.0,4,Banner & Large Format
+P0167,481,1,95000.0,95000.0,2,Cetak Dokumen & Kertas A3
+P0168,147,4,2339000.0,584750.0,8,Merchandise & Stempel
+P0169,481,1,125000.0,125000.0,1,Banner & Large Format
+P0170,183,9,429200.0,47688.89,15,Banner & Large Format
+P0171,1,9,475000.0,52777.78,10,Lainnya
+P0172,89,8,670000.0,83750.0,8,Merchandise & Stempel
+P0173,479,1,173160.0,173160.0,1,Banner & Large Format
+P0174,26,26,4451766.0,171221.77,27,Banner & Large Format
+P0175,479,1,800000.0,800000.0,1,Lainnya
+P0176,95,3,148400.0,49466.67,5,Banner & Large Format
+P0177,475,2,215000.0,107500.0,4,Merchandise & Stempel
+P0178,9,9,1105500.0,122833.33,12,Banner & Large Format
+P0179,11,17,1218000.0,71647.06,22,Banner & Large Format
+P0180,73,2,425000.0,212500.0,2,Banner & Large Format
+P0181,477,1,51000.0,51000.0,2,Banner & Large Format
+P0182,292,11,1883000.0,171181.82,13,Banner & Large Format
+P0183,477,1,26000.0,26000.0,1,Banner & Large Format
+P0184,476,1,55000.0,55000.0,1,Merchandise & Stempel
+P0185,476,1,71800.0,71800.0,2,Banner & Large Format
+P0186,113,4,222000.0,55500.0,6,Banner & Large Format
+P0187,430,2,140000.0,70000.0,2,Cetak Dokumen & Kertas A3
+P0188,344,2,325020.0,162510.0,5,Banner & Large Format
+P0189,476,1,52000.0,52000.0,1,Banner & Large Format
+P0191,1,22,3081350.0,140061.36,36,Banner & Large Format
+P0192,98,2,288000.0,144000.0,2,Banner & Large Format
+P0193,30,33,30998320.0,939343.03,44,Stiker & Label
+P0194,111,8,1241000.0,155125.0,10,Banner & Large Format
+P0195,99,8,1095300.0,136912.5,10,Banner & Large Format
+P0196,474,1,45000.0,45000.0,1,Cetak Dokumen & Kertas A3
+P0197,474,1,60000.0,60000.0,2,Merchandise & Stempel
+P0198,223,5,470800.0,94160.0,9,Banner & Large Format
+P0199,473,1,180000.0,180000.0,1,Stiker & Label
+P0200,472,1,400000.0,400000.0,5,Merchandise & Stempel
+P0201,472,1,85000.0,85000.0,1,Merchandise & Stempel
+P0202,267,6,858000.0,143000.0,6,Banner & Large Format
+P0203,134,4,128000.0,32000.0,5,Banner & Large Format
+P0204,471,1,170320.0,170320.0,4,Banner & Large Format
+P0205,292,3,222500.0,74166.67,6,Banner & Large Format
+P0206,470,1,51000.0,51000.0,2,Banner & Large Format
+P0208,469,2,181000.0,90500.0,3,Banner & Large Format
+P0209,469,1,69000.0,69000.0,2,Banner & Large Format
+P0210,469,1,181000.0,181000.0,2,Banner & Large Format
+P0211,469,1,51000.0,51000.0,2,Banner & Large Format
+P0212,86,1,30000.0,30000.0,1,Stiker & Label
+P0213,469,1,45000.0,45000.0,3,Banner & Large Format
+P0214,467,1,156000.0,156000.0,2,Banner & Large Format
+P0216,418,3,143500.0,47833.33,4,Banner & Large Format
+P0217,466,1,78000.0,78000.0,1,Banner & Large Format
+P0218,327,4,238000.0,59500.0,7,Merchandise & Stempel
+P0219,458,2,277000.0,138500.0,3,Stiker & Label
+P0220,465,1,26000.0,26000.0,1,Banner & Large Format
+P0221,10,16,2642000.0,165125.0,26,Banner & Large Format
+P0223,108,7,594600.0,84942.86,11,Stiker & Label
+P0224,12,6,28627200.0,4771200.0,11,Stiker & Label
+P0225,464,1,657900.0,657900.0,3,Stiker & Label
+P0226,464,1,40000.0,40000.0,1,Merchandise & Stempel
+P0227,464,1,78000.0,78000.0,2,Banner & Large Format
+P0228,330,2,56000.0,28000.0,4,Finishing & Aksesoris
+P0229,463,1,41600.0,41600.0,1,Banner & Large Format
+P0230,169,3,162000.0,54000.0,3,Stiker & Label
+P0231,461,1,125000.0,125000.0,3,Banner & Large Format
+P0232,461,1,125000.0,125000.0,3,Banner & Large Format
+P0233,461,1,44200.0,44200.0,1,Banner & Large Format
+P0234,387,2,91000.0,45500.0,3,Banner & Large Format
+P0235,460,1,130000.0,130000.0,2,Cetak Dokumen & Kertas A3
+P0236,460,1,78000.0,78000.0,1,Banner & Large Format
+P0237,222,4,470000.0,117500.0,9,Banner & Large Format
+P0240,117,10,1440000.0,144000.0,10,Banner & Large Format
+P0241,18,8,853000.0,106625.0,9,Banner & Large Format
+P0242,70,7,1152280.0,164611.43,12,Banner & Large Format
+P0243,107,2,1232000.0,616000.0,2,Banner & Large Format
+P0245,458,2,1299800.0,649900.0,7,Banner & Large Format
+P0246,458,1,100000.0,100000.0,1,Merchandise & Stempel
+P0247,177,12,5342715.0,445226.25,17,Banner & Large Format
+P0248,458,1,52000.0,52000.0,1,Banner & Large Format
+P0249,2,49,4661000.0,95122.45,85,Banner & Large Format
+P0250,99,6,1847000.0,307833.33,11,Cetak Dokumen & Kertas A3
+P0251,456,1,75000.0,75000.0,2,Lainnya
+P0252,311,2,96000.0,48000.0,4,Banner & Large Format
+P0254,147,9,5452500.0,605833.33,14,Banner & Large Format
+P0255,455,1,145000.0,145000.0,3,Banner & Large Format
+P0256,454,2,120000.0,60000.0,3,Stiker & Label
+P0257,454,1,59800.0,59800.0,1,Banner & Large Format
+P0258,369,2,194500.0,97250.0,3,Banner & Large Format
+P0259,454,1,133000.0,133000.0,2,Banner & Large Format
+P0260,91,9,862000.0,95777.78,14,Banner & Large Format
+P0261,451,2,1944000.0,972000.0,5,Banner & Large Format
+P0262,46,9,3105300.0,345033.33,9,Stiker & Label
+P0263,453,1,78000.0,78000.0,1,Banner & Large Format
+P0264,453,1,113100.0,113100.0,2,Banner & Large Format
+P0265,453,2,160000.0,80000.0,2,Banner & Large Format
+P0267,347,3,105000.0,35000.0,3,Cetak Dokumen & Kertas A3
+P0268,452,1,108200.0,108200.0,2,Banner & Large Format
+P0269,452,1,50000.0,50000.0,1,Banner & Large Format
+P0270,49,4,231000.0,57750.0,8,Banner & Large Format
+P0271,450,1,30000.0,30000.0,1,Stiker & Label
+P0272,26,7,811000.0,115857.14,13,Banner & Large Format
+P0273,450,1,301000.0,301000.0,2,Banner & Large Format
+P0274,354,2,142000.0,71000.0,4,Jasa Desain
+P0276,449,1,52000.0,52000.0,1,Banner & Large Format
+P0277,57,4,319000.0,79750.0,5,Banner & Large Format
+P0279,448,1,117000.0,117000.0,1,Banner & Large Format
+P0280,447,1,60000.0,60000.0,1,Merchandise & Stempel
+P0281,446,2,290000.0,145000.0,2,Merchandise & Stempel
+P0282,447,1,52000.0,52000.0,1,Banner & Large Format
+P0283,67,4,167600.0,41900.0,4,Banner & Large Format
+P0284,447,1,155000.0,155000.0,2,Merchandise & Stempel
+P0285,446,1,66000.0,66000.0,1,Cetak Dokumen & Kertas A3
+P0286,445,1,65000.0,65000.0,1,Merchandise & Stempel
+P0287,445,1,52000.0,52000.0,1,Banner & Large Format
+P0289,10,2,130000.0,65000.0,2,Banner & Large Format
+P0290,445,1,156000.0,156000.0,1,Banner & Large Format
+P0291,444,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P0292,443,2,215000.0,107500.0,5,Cetak Dokumen & Kertas A3
+P0293,444,1,80000.0,80000.0,1,Banner & Large Format
+P0296,444,1,95000.0,95000.0,2,Cetak Dokumen & Kertas A3
+P0297,444,1,70000.0,70000.0,1,Stiker & Label
+P0298,443,1,146200.0,146200.0,3,Banner & Large Format
+P0299,443,1,453700.0,453700.0,3,Banner & Large Format
+P0300,443,1,156000.0,156000.0,1,Banner & Large Format
+P0301,443,1,52000.0,52000.0,1,Banner & Large Format
+P0302,443,1,131000.0,131000.0,3,Banner & Large Format
+P0303,187,6,352000.0,58666.67,9,Banner & Large Format
+P0304,290,3,115000.0,38333.33,3,Banner & Large Format
+P0305,442,1,26000.0,26000.0,1,Banner & Large Format
+P0306,442,1,36000.0,36000.0,2,Jasa Desain
+P0307,77,4,140000.0,35000.0,4,Banner & Large Format
+P0308,441,1,52000.0,52000.0,1,Banner & Large Format
+P0309,256,5,530000.0,106000.0,8,Banner & Large Format
+P0310,441,1,26000.0,26000.0,1,Banner & Large Format
+P0313,45,20,3476000.0,173800.0,37,Banner & Large Format
+P0314,441,1,61000.0,61000.0,4,Banner & Large Format
+P0315,441,1,52000.0,52000.0,1,Banner & Large Format
+P0316,429,2,111500.0,55750.0,4,Stiker & Label
+P0318,49,10,944400.0,94440.0,15,Banner & Large Format
+P0319,440,1,291000.0,291000.0,3,Banner & Large Format
+P0320,439,1,25000.0,25000.0,2,Finishing & Aksesoris
+P0322,437,2,440500.0,220250.0,6,Banner & Large Format
+P0323,438,1,305000.0,305000.0,5,Banner & Large Format
+P0324,436,1,52000.0,52000.0,1,Stiker & Label
+P0325,37,6,583975.0,97329.17,13,Banner & Large Format
+P0326,435,1,52000.0,52000.0,1,Banner & Large Format
+P0327,434,1,64000.0,64000.0,2,Banner & Large Format
+P0328,433,1,136500.0,136500.0,2,Banner & Large Format
+P0329,433,1,117000.0,117000.0,1,Banner & Large Format
+P0331,7,11,826000.0,75090.91,14,Stiker & Label
+P0332,432,1,103000.0,103000.0,2,Banner & Large Format
+P0334,431,1,156000.0,156000.0,1,Banner & Large Format
+P0335,105,6,339500.0,56583.33,6,Banner & Large Format
+P0336,3,8,1068500.0,133562.5,10,Banner & Large Format
+P0337,429,1,142600.0,142600.0,4,Banner & Large Format
+P0338,429,1,72000.0,72000.0,2,Banner & Large Format
+P0339,428,1,73800.0,73800.0,3,Banner & Large Format
+P0340,428,1,103000.0,103000.0,2,Banner & Large Format
+P0341,427,1,337000.0,337000.0,2,Banner & Large Format
+P0342,95,5,557000.0,111400.0,7,Banner & Large Format
+P0343,424,2,279800.0,139900.0,4,Banner & Large Format
+P0344,423,1,97800.0,97800.0,3,Banner & Large Format
+P0345,423,1,45000.0,45000.0,2,Banner & Large Format
+P0346,414,2,493000.0,246500.0,5,Banner & Large Format
+P0347,422,1,90000.0,90000.0,1,Banner & Large Format
+P0348,59,15,2818700.0,187913.33,17,Banner & Large Format
+P0349,412,2,181000.0,90500.0,3,Banner & Large Format
+P0350,421,1,199000.0,199000.0,2,Banner & Large Format
+P0351,421,1,49000.0,49000.0,2,Banner & Large Format
+P0352,421,1,20000.0,20000.0,1,Stiker & Label
+P0353,420,1,32000.0,32000.0,1,Banner & Large Format
+P0356,419,1,132600.0,132600.0,2,Banner & Large Format
+P0357,419,2,143000.0,71500.0,3,Banner & Large Format
+P0358,418,1,130000.0,130000.0,1,Banner & Large Format
+P0359,1,9,8940000.0,993333.33,11,Banner & Large Format
+P0360,418,1,50000.0,50000.0,1,Merchandise & Stempel
+P0361,417,1,175000.0,175000.0,4,Banner & Large Format
+P0362,102,2,305000.0,152500.0,4,Banner & Large Format
+P0363,417,3,173000.0,57666.67,4,Banner & Large Format
+P0364,410,2,150000.0,75000.0,3,Banner & Large Format
+P0365,1,12,1389850.0,115820.83,16,Banner & Large Format
+P0366,413,1,3841050.0,3841050.0,10,Banner & Large Format
+P0367,413,1,65000.0,65000.0,1,Merchandise & Stempel
+P0368,54,23,7279500.0,316500.0,30,Banner & Large Format
+P0369,413,1,75000.0,75000.0,1,Banner & Large Format
+P0370,93,3,1517000.0,505666.67,5,Cetak Dokumen & Kertas A3
+P0371,412,1,1785000.0,1785000.0,2,Merchandise & Stempel
+P0372,411,1,250000.0,250000.0,1,Cetak Dokumen & Kertas A3
+P0373,411,1,1500000.0,1500000.0,1,Lainnya
+P0374,369,2,300000.0,150000.0,2,Stiker & Label
+P0375,410,1,68000.0,68000.0,1,Banner & Large Format
+P0376,280,3,540000.0,180000.0,4,Merchandise & Stempel
+P0377,410,1,30000.0,30000.0,1,Banner & Large Format
+P0380,407,1,115000.0,115000.0,2,Banner & Large Format
+P0381,405,1,110000.0,110000.0,2,Banner & Large Format
+P0382,405,2,395000.0,197500.0,3,Cetak Dokumen & Kertas A3
+P0383,405,1,70000.0,70000.0,2,Cetak Dokumen & Kertas A3
+P0384,404,1,45000.0,45000.0,2,Banner & Large Format
+P0385,403,1,432000.0,432000.0,3,Stiker & Label
+P0386,403,1,327000.0,327000.0,2,Banner & Large Format
+P0387,7,65,3415340.0,52543.69,73,Banner & Large Format
+P0389,403,1,185000.0,185000.0,3,Banner & Large Format
+P0390,402,1,94000.0,94000.0,2,Banner & Large Format
+P0391,402,1,149800.0,149800.0,2,Jasa Desain
+P0392,402,1,52000.0,52000.0,1,Stiker & Label
+P0393,396,2,1665000.0,832500.0,7,Cetak Dokumen & Kertas A3
+P0394,400,1,651000.0,651000.0,1,Stiker & Label
+P0395,278,3,448000.0,149333.33,5,Banner & Large Format
+P0396,106,47,3806125.0,80981.38,68,Banner & Large Format
+P0397,396,1,55000.0,55000.0,2,Banner & Large Format
+P0399,396,2,258500.0,129250.0,4,Banner & Large Format
+P0400,396,1,54000.0,54000.0,1,Stiker & Label
+P0401,395,2,118000.0,59000.0,2,Banner & Large Format
+P0402,394,1,570000.0,570000.0,1,"Foto, Kanvas & Akrilik"
+P0403,394,1,30000.0,30000.0,1,Stiker & Label
+P0404,382,2,11975000.0,5987500.0,7,Banner & Large Format
+P0405,393,1,65000.0,65000.0,1,Merchandise & Stempel
+P0406,393,1,179000.0,179000.0,3,Banner & Large Format
+P0407,393,1,80000.0,80000.0,1,Banner & Large Format
+P0408,279,5,480000.0,96000.0,10,Jasa Desain
+P0409,54,3,129000.0,43000.0,4,Banner & Large Format
+P0410,386,3,650000.0,216666.67,6,Banner & Large Format
+P0412,390,2,270000.0,135000.0,2,Cetak Dokumen & Kertas A3
+P0413,10,1,120000.0,120000.0,1,Banner & Large Format
+P0414,391,1,165000.0,165000.0,3,Cetak Dokumen & Kertas A3
+P0415,391,1,160000.0,160000.0,1,Banner & Large Format
+P0416,391,1,25000.0,25000.0,1,Banner & Large Format
+P0417,1,12,1266800.0,105566.67,15,Banner & Large Format
+P0418,388,2,120000.0,60000.0,4,Banner & Large Format
+P0420,388,2,127000.0,63500.0,3,Banner & Large Format
+P0421,131,6,653000.0,108833.33,12,Jasa Desain
+P0422,364,3,340400.0,113466.67,6,Stiker & Label
+P0423,390,1,30000.0,30000.0,1,Stiker & Label
+P0424,390,1,65000.0,65000.0,1,Merchandise & Stempel
+P0425,343,3,190000.0,63333.33,3,Banner & Large Format
+P0426,390,1,10000.0,10000.0,1,Stiker & Label
+P0427,390,1,45000.0,45000.0,2,Banner & Large Format
+P0428,279,2,123000.0,61500.0,3,Banner & Large Format
+P0429,389,2,175000.0,87500.0,3,Stiker & Label
+P0430,389,1,890000.0,890000.0,3,Cetak Dokumen & Kertas A3
+P0431,5,3,203500.0,67833.33,6,Banner & Large Format
+P0432,360,1,40000.0,40000.0,1,Banner & Large Format
+P0433,389,1,69000.0,69000.0,2,Banner & Large Format
+P0434,389,1,45000.0,45000.0,2,Cetak Dokumen & Kertas A3
+P0435,4,2,184000.0,92000.0,2,Merchandise & Stempel
+P0437,338,1,85000.0,85000.0,3,Banner & Large Format
+P0438,227,5,342500.0,68500.0,5,Banner & Large Format
+P0439,388,1,135000.0,135000.0,5,Finishing & Aksesoris
+P0440,388,1,45000.0,45000.0,2,Banner & Large Format
+P0441,388,1,87500.0,87500.0,1,Banner & Large Format
+P0442,150,4,1910000.0,477500.0,7,Banner & Large Format
+P0443,30,4,1770000.0,442500.0,4,Cetak Dokumen & Kertas A3
+P0444,387,1,104000.0,104000.0,3,Banner & Large Format
+P0445,387,1,105000.0,105000.0,2,Banner & Large Format
+P0446,387,1,157000.0,157000.0,4,Banner & Large Format
+P0447,387,1,78000.0,78000.0,1,Stiker & Label
+P0448,387,1,49000.0,49000.0,2,Banner & Large Format
+P0449,376,2,45000.0,22500.0,2,Merchandise & Stempel
+P0450,141,4,297000.0,74250.0,7,Stiker & Label
+P0451,386,1,90000.0,90000.0,1,Banner & Large Format
+P0452,2,7,266000.0,38000.0,7,Stiker & Label
+P0453,249,2,505000.0,252500.0,2,Banner & Large Format
+P0454,362,2,50000.0,25000.0,2,Merchandise & Stempel
+P0455,245,5,60000.0,12000.0,5,Stiker & Label
+P0456,142,7,415000.0,59285.71,8,Banner & Large Format
+P0457,182,2,258000.0,129000.0,5,Banner & Large Format
+P0458,7,4,542600.0,135650.0,6,Banner & Large Format
+P0459,385,1,10000.0,10000.0,1,Stiker & Label
+P0460,384,1,120000.0,120000.0,1,Banner & Large Format
+P0461,332,3,285000.0,95000.0,3,Cetak Dokumen & Kertas A3
+P0462,384,1,20000.0,20000.0,1,Banner & Large Format
+P0463,99,5,284000.0,56800.0,5,Stiker & Label
+P0464,353,2,1160000.0,580000.0,4,Banner & Large Format
+P0466,383,1,240000.0,240000.0,1,Banner & Large Format
+P0467,18,4,1080000.0,270000.0,6,Banner & Large Format
+P0468,383,1,175000.0,175000.0,4,Stiker & Label
+P0469,382,2,115000.0,57500.0,3,Stiker & Label
+P0470,364,2,1105000.0,552500.0,3,Cetak Dokumen & Kertas A3
+P0471,383,1,182000.0,182000.0,1,Banner & Large Format
+P0472,383,1,80000.0,80000.0,1,Merchandise & Stempel
+P0473,255,3,225000.0,75000.0,5,Merchandise & Stempel
+P0474,382,1,30000.0,30000.0,1,Stiker & Label
+P0475,382,1,75000.0,75000.0,2,Banner & Large Format
+P0476,347,3,115000.0,38333.33,3,Banner & Large Format
+P0477,381,1,220000.0,220000.0,2,Cetak Dokumen & Kertas A3
+P0478,12,8,970000.0,121250.0,8,Banner & Large Format
+P0480,275,2,192000.0,96000.0,2,Banner & Large Format
+P0481,160,4,196250.0,49062.5,6,Banner & Large Format
+P0482,380,1,375000.0,375000.0,2,Banner & Large Format
+P0483,380,1,30000.0,30000.0,1,Banner & Large Format
+P0484,281,2,118000.0,59000.0,2,Banner & Large Format
+P0485,380,1,40800.0,40800.0,1,Stiker & Label
+P0487,22,27,4172000.0,154518.52,36,Banner & Large Format
+P0488,380,1,62500.0,62500.0,2,Banner & Large Format
+P0489,380,1,75000.0,75000.0,1,Banner & Large Format
+P0490,96,2,770000.0,385000.0,3,Stiker & Label
+P0491,249,5,255200.0,51040.0,6,Banner & Large Format
+P0492,40,6,990000.0,165000.0,8,Banner & Large Format
+P0494,375,4,549600.0,137400.0,5,Stiker & Label
+P0495,65,15,1303000.0,86866.67,18,Stiker & Label
+P0496,375,2,120000.0,60000.0,6,Cetak Dokumen & Kertas A3
+P0498,378,1,60000.0,60000.0,1,Merchandise & Stempel
+P0500,376,1,94200.0,94200.0,1,Banner & Large Format
+P0501,376,1,121000.0,121000.0,3,Banner & Large Format
+P0503,376,1,1085000.0,1085000.0,2,Merchandise & Stempel
+P0504,376,2,180000.0,90000.0,3,Cetak Dokumen & Kertas A3
+P0505,196,6,1255000.0,209166.67,11,Banner & Large Format
+P0506,370,3,180000.0,60000.0,3,Banner & Large Format
+P0507,376,1,27500.0,27500.0,2,Finishing & Aksesoris
+P0508,376,1,15000.0,15000.0,1,Stiker & Label
+P0509,376,1,60000.0,60000.0,1,Stiker & Label
+P0510,376,1,120000.0,120000.0,1,Stiker & Label
+P0511,343,2,120000.0,60000.0,2,Banner & Large Format
+P0513,372,2,40000.0,20000.0,2,Banner & Large Format
+P0514,375,1,100000.0,100000.0,2,Banner & Large Format
+P0515,375,1,120000.0,120000.0,1,Banner & Large Format
+P0516,254,7,1055000.0,150714.29,7,Banner & Large Format
+P0517,374,1,120000.0,120000.0,1,Banner & Large Format
+P0518,374,1,255000.0,255000.0,1,Cetak Dokumen & Kertas A3
+P0520,372,1,65000.0,65000.0,2,Banner & Large Format
+P0521,372,1,150000.0,150000.0,2,Banner & Large Format
+P0522,372,1,90000.0,90000.0,1,Banner & Large Format
+P0523,372,1,40000.0,40000.0,1,Banner & Large Format
+P0524,3,3,250000.0,83333.33,4,Banner & Large Format
+P0525,372,1,40000.0,40000.0,1,Banner & Large Format
+P0526,320,2,120000.0,60000.0,2,Cetak Dokumen & Kertas A3
+P0527,193,2,847000.0,423500.0,4,Banner & Large Format
+P0529,113,2,215000.0,107500.0,2,Banner & Large Format
+P0530,371,1,30000.0,30000.0,1,Stiker & Label
+P0531,371,1,60000.0,60000.0,1,Stiker & Label
+P0532,64,3,324000.0,108000.0,5,Stiker & Label
+P0533,370,1,645000.0,645000.0,4,Cetak Dokumen & Kertas A3
+P0535,370,1,60000.0,60000.0,1,Banner & Large Format
+P0536,370,2,125000.0,62500.0,2,Banner & Large Format
+P0537,366,3,290000.0,96666.67,3,Banner & Large Format
+P0538,33,14,599950.0,42853.57,15,Banner & Large Format
+P0539,370,1,65000.0,65000.0,2,Banner & Large Format
+P0540,369,1,18200.0,18200.0,1,Stiker & Label
+P0541,369,1,10000.0,10000.0,1,Cetak Dokumen & Kertas A3
+P0542,369,1,250000.0,250000.0,1,Banner & Large Format
+P0543,8,42,2633575.0,62704.17,49,Banner & Large Format
+P0544,369,1,125000.0,125000.0,1,Cetak Dokumen & Kertas A3
+P0545,77,5,620000.0,124000.0,5,Banner & Large Format
+P0546,368,1,201000.0,201000.0,2,Jasa Desain
+P0547,7,14,3636000.0,259714.29,19,Banner & Large Format
+P0548,368,1,30000.0,30000.0,1,Stiker & Label
+P0549,265,3,145000.0,48333.33,5,Banner & Large Format
+P0550,222,3,550000.0,183333.33,3,Banner & Large Format
+P0551,367,2,676500.0,338250.0,4,Banner & Large Format
+P0552,368,1,90000.0,90000.0,2,Cetak Dokumen & Kertas A3
+P0553,368,1,80000.0,80000.0,1,Banner & Large Format
+P0555,366,1,80000.0,80000.0,1,Banner & Large Format
+P0556,367,1,165000.0,165000.0,3,Cetak Dokumen & Kertas A3
+P0557,366,2,262000.0,131000.0,2,Banner & Large Format
+P0558,365,2,205000.0,102500.0,3,Cetak Dokumen & Kertas A3
+P0559,11,13,930000.0,71538.46,16,Banner & Large Format
+P0560,366,1,273000.0,273000.0,1,Stiker & Label
+P0561,366,1,40000.0,40000.0,1,Banner & Large Format
+P0562,366,1,20000.0,20000.0,1,Banner & Large Format
+P0563,365,2,1571000.0,785500.0,4,Banner & Large Format
+P0564,366,2,155000.0,77500.0,3,Banner & Large Format
+P0565,365,1,20000.0,20000.0,1,Banner & Large Format
+P0566,334,6,2045000.0,340833.33,7,Cetak Dokumen & Kertas A3
+P0567,357,2,69000.0,34500.0,3,Stiker & Label
+P0569,365,1,40000.0,40000.0,2,Banner & Large Format
+P0570,362,2,441000.0,220500.0,3,Banner & Large Format
+P0571,364,1,40000.0,40000.0,2,Stiker & Label
+P0572,364,1,80000.0,80000.0,2,Lainnya
+P0573,364,1,319800.0,319800.0,1,Stiker & Label
+P0574,30,5,941000.0,188200.0,11,Banner & Large Format
+P0575,10,10,515500.0,51550.0,11,Stiker & Label
+P0576,364,1,108000.0,108000.0,1,Cetak Dokumen & Kertas A3
+P0578,363,1,40000.0,40000.0,1,Banner & Large Format
+P0579,10,5,200000.0,40000.0,5,Banner & Large Format
+P0580,111,10,730000.0,73000.0,12,Banner & Large Format
+P0582,363,1,124000.0,124000.0,1,Banner & Large Format
+P0583,59,3,210000.0,70000.0,6,Stiker & Label
+P0584,145,2,235000.0,117500.0,2,Banner & Large Format
+P0585,363,1,35000.0,35000.0,1,Cetak Dokumen & Kertas A3
+P0586,360,2,118000.0,59000.0,2,Banner & Large Format
+P0587,363,1,45000.0,45000.0,2,Banner & Large Format
+P0588,363,1,40000.0,40000.0,1,Banner & Large Format
+P0590,362,1,45000.0,45000.0,2,Banner & Large Format
+P0591,362,1,85000.0,85000.0,2,Banner & Large Format
+P0592,362,1,85000.0,85000.0,2,Banner & Large Format
+P0593,177,4,820000.0,205000.0,5,Banner & Large Format
+P0594,19,3,180000.0,60000.0,3,Banner & Large Format
+P0595,361,1,20000.0,20000.0,1,Banner & Large Format
+P0597,360,1,15000.0,15000.0,1,Merchandise & Stempel
+P0598,359,1,150000.0,150000.0,2,Lainnya
+P0599,359,1,145000.0,145000.0,2,Banner & Large Format
+P0600,355,2,195000.0,97500.0,3,Cetak Dokumen & Kertas A3
+P0601,358,2,125000.0,62500.0,4,Banner & Large Format
+P0602,346,2,420000.0,210000.0,2,Banner & Large Format
+P0604,191,2,337500.0,168750.0,2,Banner & Large Format
+P0605,358,1,65000.0,65000.0,1,Merchandise & Stempel
+P0606,358,1,195000.0,195000.0,1,Cetak Dokumen & Kertas A3
+P0609,356,1,75000.0,75000.0,1,Merchandise & Stempel
+P0610,218,3,414000.0,138000.0,4,Banner & Large Format
+P0611,333,2,192000.0,96000.0,2,Banner & Large Format
+P0612,345,3,223000.0,74333.33,5,Banner & Large Format
+P0614,355,1,22000.0,22000.0,1,Cetak Dokumen & Kertas A3
+P0615,355,1,90000.0,90000.0,1,Banner & Large Format
+P0616,355,1,97000.0,97000.0,2,Jasa Desain
+P0617,355,1,20000.0,20000.0,1,Banner & Large Format
+P0618,355,1,40000.0,40000.0,1,Banner & Large Format
+P0619,355,1,40000.0,40000.0,1,Banner & Large Format
+P0620,355,1,60000.0,60000.0,2,Banner & Large Format
+P0621,355,1,40000.0,40000.0,1,Banner & Large Format
+P0622,354,1,20000.0,20000.0,1,Banner & Large Format
+P0623,128,2,35000.0,17500.0,2,Banner & Large Format
+P0624,353,1,900000.0,900000.0,1,Lainnya
+P0625,353,1,231000.0,231000.0,1,Lainnya
+P0626,353,1,32000.0,32000.0,1,Banner & Large Format
+P0627,352,1,120000.0,120000.0,1,Banner & Large Format
+P0629,352,1,60000.0,60000.0,1,Banner & Large Format
+P0630,352,1,30000.0,30000.0,1,Stiker & Label
+P0631,352,1,65000.0,65000.0,2,Banner & Large Format
+P0634,321,3,1600000.0,533333.33,3,Cetak Dokumen & Kertas A3
+P0635,26,3,520000.0,173333.33,3,Cetak Dokumen & Kertas A3
+P0636,350,1,140400.0,140400.0,1,Stiker & Label
+P0637,120,5,219000.0,43800.0,7,Banner & Large Format
+P0638,57,6,492500.0,82083.33,8,Banner & Large Format
+P0639,349,1,20000.0,20000.0,1,Banner & Large Format
+P0640,349,1,40000.0,40000.0,1,Banner & Large Format
+P0641,349,1,130000.0,130000.0,2,Banner & Large Format
+P0643,349,1,90000.0,90000.0,1,Banner & Large Format
+P0644,348,3,180000.0,60000.0,3,Banner & Large Format
+P0645,259,2,256000.0,128000.0,3,Banner & Large Format
+P0646,208,2,465000.0,232500.0,6,Banner & Large Format
+P0647,327,2,105000.0,52500.0,3,Banner & Large Format
+P0648,348,1,20000.0,20000.0,1,Banner & Large Format
+P0650,347,1,145000.0,145000.0,2,Banner & Large Format
+P0651,40,6,835000.0,139166.67,12,Banner & Large Format
+P0652,330,2,220000.0,110000.0,5,Banner & Large Format
+P0657,31,3,420000.0,140000.0,5,Banner & Large Format
+P0658,345,1,25000.0,25000.0,2,Cetak Dokumen & Kertas A3
+P0659,344,2,95000.0,47500.0,2,Jasa Desain
+P0660,310,7,881000.0,125857.14,10,Cetak Dokumen & Kertas A3
+P0661,299,3,225000.0,75000.0,3,Banner & Large Format
+P0662,344,1,375000.0,375000.0,1,Stiker & Label
+P0663,344,1,20000.0,20000.0,1,Banner & Large Format
+P0665,344,1,115000.0,115000.0,2,Banner & Large Format
+P0666,344,1,30000.0,30000.0,1,Banner & Large Format
+P0667,344,1,10000.0,10000.0,1,Stiker & Label
+P0668,303,3,100000.0,33333.33,3,Banner & Large Format
+P0669,343,1,120000.0,120000.0,1,Banner & Large Format
+P0670,343,1,80000.0,80000.0,1,Banner & Large Format
+P0671,343,1,240000.0,240000.0,1,Stiker & Label
+P0672,254,5,718250.0,143650.0,15,Banner & Large Format
+P0673,343,1,72000.0,72000.0,1,Banner & Large Format
+P0674,224,3,141000.0,47000.0,3,Stiker & Label
+P0675,321,2,518000.0,259000.0,4,Banner & Large Format
+P0676,53,7,1728000.0,246857.14,10,Banner & Large Format
+P0678,220,2,35000.0,17500.0,2,Merchandise & Stempel
+P0679,342,1,105000.0,105000.0,2,Banner & Large Format
+P0680,342,1,80000.0,80000.0,1,Banner & Large Format
+P0681,342,1,40000.0,40000.0,1,Banner & Large Format
+P0682,318,3,1104000.0,368000.0,8,Banner & Large Format
+P0683,342,1,40000.0,40000.0,1,Banner & Large Format
+P0684,60,2,411000.0,205500.0,4,Banner & Large Format
+P0685,342,1,80000.0,80000.0,1,Banner & Large Format
+P0686,342,1,80000.0,80000.0,1,Banner & Large Format
+P0687,342,1,181000.0,181000.0,2,Banner & Large Format
+P0688,342,1,80000.0,80000.0,1,Banner & Large Format
+P0689,342,1,104000.0,104000.0,2,Banner & Large Format
+P0690,37,3,209000.0,69666.67,3,Banner & Large Format
+P0691,342,1,32000.0,32000.0,1,Banner & Large Format
+P0692,342,1,32000.0,32000.0,1,Banner & Large Format
+P0694,65,9,1263000.0,140333.33,13,Banner & Large Format
+P0695,342,1,60000.0,60000.0,1,Banner & Large Format
+P0697,339,2,352000.0,176000.0,4,Banner & Large Format
+P0698,342,2,60000.0,30000.0,2,Banner & Large Format
+P0699,4,4,335000.0,83750.0,4,Stiker & Label
+P0700,341,1,10000.0,10000.0,1,Stiker & Label
+P0701,341,1,24000.0,24000.0,1,Banner & Large Format
+P0702,341,1,158000.0,158000.0,3,Banner & Large Format
+P0703,60,10,1590000.0,159000.0,12,Banner & Large Format
+P0704,341,1,70000.0,70000.0,1,Lainnya
+P0705,341,1,140000.0,140000.0,1,Merchandise & Stempel
+P0706,341,1,85000.0,85000.0,2,Banner & Large Format
+P0707,341,1,40000.0,40000.0,1,Banner & Large Format
+P0708,341,1,40000.0,40000.0,1,Banner & Large Format
+P0709,316,2,147000.0,73500.0,3,Banner & Large Format
+P0710,340,1,125000.0,125000.0,2,Banner & Large Format
+P0711,340,1,40000.0,40000.0,1,Banner & Large Format
+P0712,340,1,903000.0,903000.0,6,Cetak Dokumen & Kertas A3
+P0713,312,4,1165000.0,291250.0,8,Merchandise & Stempel
+P0714,71,4,231000.0,57750.0,5,Banner & Large Format
+P0715,339,1,104000.0,104000.0,1,Stiker & Label
+P0716,339,1,200000.0,200000.0,2,Jasa Desain
+P0717,339,1,30000.0,30000.0,1,Banner & Large Format
+P0718,338,1,80000.0,80000.0,4,Banner & Large Format
+P0719,338,1,100000.0,100000.0,1,Stiker & Label
+P0720,338,1,45000.0,45000.0,2,Banner & Large Format
+P0721,338,1,65000.0,65000.0,2,Banner & Large Format
+P0722,166,4,425500.0,106375.0,9,Finishing & Aksesoris
+P0723,45,4,210000.0,52500.0,4,Banner & Large Format
+P0725,337,1,316300.0,316300.0,2,Banner & Large Format
+P0727,337,1,90000.0,90000.0,1,Stiker & Label
+P0728,337,1,88000.0,88000.0,2,Banner & Large Format
+P0729,337,1,153000.0,153000.0,2,Jasa Desain
+P0730,336,1,10000.0,10000.0,1,Stiker & Label
+P0731,336,1,140000.0,140000.0,1,Cetak Dokumen & Kertas A3
+P0732,335,1,65000.0,65000.0,2,Banner & Large Format
+P0733,335,1,360000.0,360000.0,1,Merchandise & Stempel
+P0734,325,2,450000.0,225000.0,2,Cetak Dokumen & Kertas A3
+P0735,334,1,14000.0,14000.0,1,Stiker & Label
+P0736,334,1,147000.0,147000.0,3,Banner & Large Format
+P0738,294,2,196000.0,98000.0,4,Jasa Desain
+P0739,327,3,315000.0,105000.0,3,Cetak Dokumen & Kertas A3
+P0740,333,1,220000.0,220000.0,1,Banner & Large Format
+P0741,329,2,210000.0,105000.0,5,Cetak Dokumen & Kertas A3
+P0742,333,1,185000.0,185000.0,1,Cetak Dokumen & Kertas A3
+P0743,319,2,132000.0,66000.0,2,Merchandise & Stempel
+P0744,82,13,977800.0,75215.38,15,Banner & Large Format
+P0745,332,2,20000.0,10000.0,2,Lainnya
+P0747,332,1,68000.0,68000.0,2,Cetak Dokumen & Kertas A3
+P0748,328,2,911000.0,455500.0,5,Banner & Large Format
+P0749,332,1,65000.0,65000.0,1,Stiker & Label
+P0750,4,4,375000.0,93750.0,7,Banner & Large Format
+P0752,332,1,675000.0,675000.0,2,Banner & Large Format
+P0753,331,1,60000.0,60000.0,1,Merchandise & Stempel
+P0754,331,1,110000.0,110000.0,3,Banner & Large Format
+P0755,138,8,979000.0,122375.0,14,Banner & Large Format
+P0756,331,1,200000.0,200000.0,1,"Foto, Kanvas & Akrilik"
+P0757,331,1,40000.0,40000.0,1,Banner & Large Format
+P0759,329,1,85000.0,85000.0,2,Banner & Large Format
+P0760,328,1,20000.0,20000.0,1,Banner & Large Format
+P0761,328,1,360000.0,360000.0,2,Banner & Large Format
+P0763,328,1,145000.0,145000.0,2,Banner & Large Format
+P0764,327,2,105000.0,52500.0,4,Banner & Large Format
+P0765,221,3,168000.0,56000.0,3,Banner & Large Format
+P0766,263,3,545000.0,181666.67,6,Banner & Large Format
+P0767,327,1,65000.0,65000.0,1,Merchandise & Stempel
+P0768,327,1,30000.0,30000.0,1,Jasa Desain
+P0769,327,1,25000.0,25000.0,1,Stiker & Label
+P0770,175,3,570000.0,190000.0,3,Banner & Large Format
+P0771,326,1,60000.0,60000.0,1,Stiker & Label
+P0772,325,2,1470000.0,735000.0,2,Banner & Large Format
+P0773,326,1,65000.0,65000.0,2,Banner & Large Format
+P0774,325,1,135000.0,135000.0,2,Banner & Large Format
+P0775,325,1,30000.0,30000.0,1,Banner & Large Format
+P0776,325,1,60000.0,60000.0,1,Banner & Large Format
+P0777,243,2,393200.0,196600.0,5,Jasa Desain
+P0778,325,2,50000.0,25000.0,2,Banner & Large Format
+P0779,189,4,128000.0,32000.0,5,Banner & Large Format
+P0781,325,1,360000.0,360000.0,1,Cetak Dokumen & Kertas A3
+P0783,324,1,10000.0,10000.0,1,Cetak Dokumen & Kertas A3
+P0784,323,2,180000.0,90000.0,2,Banner & Large Format
+P0785,49,7,1070000.0,152857.14,12,Banner & Large Format
+P0786,226,4,110000.0,27500.0,4,Stiker & Label
+P0787,290,3,514000.0,171333.33,5,Banner & Large Format
+P0789,15,15,1998250.0,133216.67,15,Banner & Large Format
+P0790,322,1,15000.0,15000.0,1,Stiker & Label
+P0793,322,1,46332.0,46332.0,1,Stiker & Label
+P0795,322,1,80000.0,80000.0,1,Banner & Large Format
+P0796,321,1,40000.0,40000.0,1,Banner & Large Format
+P0798,293,2,90000.0,45000.0,3,Banner & Large Format
+P0799,320,2,240000.0,120000.0,5,Banner & Large Format
+P0801,5,3,360000.0,120000.0,11,Banner & Large Format
+P0802,10,14,1134000.0,81000.0,15,Banner & Large Format
+P0803,320,1,250000.0,250000.0,1,Cetak Dokumen & Kertas A3
+P0804,319,1,30000.0,30000.0,1,Stiker & Label
+P0805,297,3,586500.0,195500.0,3,Lainnya
+P0806,319,1,20000.0,20000.0,1,Stiker & Label
+P0807,318,1,15000.0,15000.0,1,Merchandise & Stempel
+P0809,318,1,745000.0,745000.0,2,Cetak Dokumen & Kertas A3
+P0810,317,2,1152000.0,576000.0,3,Banner & Large Format
+P0811,318,1,135000.0,135000.0,1,Banner & Large Format
+P0812,192,6,647000.0,107833.33,10,Merchandise & Stempel
+P0813,317,1,612900.0,612900.0,2,"Foto, Kanvas & Akrilik"
+P0814,317,1,54000.0,54000.0,2,Finishing & Aksesoris
+P0815,317,1,85000.0,85000.0,2,Banner & Large Format
+P0816,316,2,245520.0,122760.0,5,Stiker & Label
+P0817,316,1,120000.0,120000.0,1,Banner & Large Format
+P0818,167,4,185000.0,46250.0,4,Banner & Large Format
+P0819,299,8,155000.0,19375.0,10,Cetak Dokumen & Kertas A3
+P0820,294,4,480000.0,120000.0,9,Cetak Dokumen & Kertas A3
+P0822,315,1,160000.0,160000.0,1,Banner & Large Format
+P0823,315,1,26000.0,26000.0,1,Stiker & Label
+P0824,314,1,65000.0,65000.0,2,Banner & Large Format
+P0825,314,1,90000.0,90000.0,2,Finishing & Aksesoris
+P0826,75,5,305800.0,61160.0,9,Banner & Large Format
+P0827,314,1,320000.0,320000.0,4,Banner & Large Format
+P0828,118,4,411000.0,102750.0,8,Banner & Large Format
+P0829,305,3,340000.0,113333.33,3,Banner & Large Format
+P0830,313,1,73000.0,73000.0,2,Banner & Large Format
+P0831,312,1,200000.0,200000.0,2,Cetak Dokumen & Kertas A3
+P0832,312,1,65000.0,65000.0,2,Banner & Large Format
+P0833,27,10,1928800.0,192880.0,14,Banner & Large Format
+P0834,311,1,900000.0,900000.0,1,Merchandise & Stempel
+P0835,311,1,40000.0,40000.0,1,Banner & Large Format
+P0836,106,12,1280000.0,106666.67,18,Banner & Large Format
+P0837,310,1,13000.0,13000.0,1,Stiker & Label
+P0838,299,5,381000.0,76200.0,7,Jasa Desain
+P0839,310,1,148200.0,148200.0,1,Stiker & Label
+P0840,310,1,145000.0,145000.0,2,Banner & Large Format
+P0841,309,1,65000.0,65000.0,1,Merchandise & Stempel
+P0842,197,4,182500.0,45625.0,4,Banner & Large Format
+P0843,308,1,97600.0,97600.0,3,Banner & Large Format
+P0844,307,2,1445000.0,722500.0,4,Banner & Large Format
+P0845,307,1,10000.0,10000.0,1,Cetak Dokumen & Kertas A3
+P0846,307,1,135000.0,135000.0,2,Cetak Dokumen & Kertas A3
+P0847,19,3,182000.0,60666.67,3,Banner & Large Format
+P0848,306,1,65000.0,65000.0,1,Merchandise & Stempel
+P0849,306,1,265000.0,265000.0,2,Banner & Large Format
+P0850,306,1,72400.0,72400.0,1,Banner & Large Format
+P0852,305,1,55000.0,55000.0,2,Cetak Dokumen & Kertas A3
+P0853,64,2,135000.0,67500.0,2,Banner & Large Format
+P0854,167,2,285000.0,142500.0,3,Banner & Large Format
+P0855,303,1,150000.0,150000.0,1,Merchandise & Stempel
+P0857,172,5,210000.0,42000.0,5,Stiker & Label
+P0858,302,1,220000.0,220000.0,2,Banner & Large Format
+P0859,302,1,155000.0,155000.0,3,Cetak Dokumen & Kertas A3
+P0860,302,1,1455000.0,1455000.0,1,Cetak Dokumen & Kertas A3
+P0861,302,1,65000.0,65000.0,1,Merchandise & Stempel
+P0862,14,4,338900.0,84725.0,7,Finishing & Aksesoris
+P0863,281,2,280000.0,140000.0,2,Merchandise & Stempel
+P0864,301,1,10000.0,10000.0,1,Cetak Dokumen & Kertas A3
+P0865,300,1,213000.0,213000.0,3,Banner & Large Format
+P0866,300,2,20000.0,10000.0,4,Cetak Dokumen & Kertas A3
+P0867,300,1,80000.0,80000.0,1,Banner & Large Format
+P0868,300,1,60000.0,60000.0,1,Cetak Dokumen & Kertas A3
+P0869,300,1,60000.0,60000.0,1,Banner & Large Format
+P0870,300,1,60000.0,60000.0,1,Stiker & Label
+P0871,165,2,182000.0,91000.0,4,Banner & Large Format
+P0872,67,1,45000.0,45000.0,2,Banner & Large Format
+P0873,267,2,260000.0,130000.0,3,Stiker & Label
+P0874,298,4,230000.0,57500.0,5,Cetak Dokumen & Kertas A3
+P0875,297,2,210000.0,105000.0,5,Banner & Large Format
+P0876,41,20,3505850.0,175292.5,28,Banner & Large Format
+P0878,298,1,40800.0,40800.0,1,Banner & Large Format
+P0879,298,1,360000.0,360000.0,1,Banner & Large Format
+P0880,266,3,250000.0,83333.33,4,Cetak Dokumen & Kertas A3
+P0881,297,1,30000.0,30000.0,2,Cetak Dokumen & Kertas A3
+P0882,297,1,40000.0,40000.0,1,Banner & Large Format
+P0883,297,1,300000.0,300000.0,2,Banner & Large Format
+P0884,3,4,225000.0,56250.0,4,Merchandise & Stempel
+P0885,296,1,124000.0,124000.0,1,Banner & Large Format
+P0886,230,3,205000.0,68333.33,3,Cetak Dokumen & Kertas A3
+P0887,127,4,180000.0,45000.0,4,Banner & Large Format
+P0888,295,2,96800.0,48400.0,3,Banner & Large Format
+P0889,296,1,180000.0,180000.0,1,Stiker & Label
+P0890,24,9,3114000.0,346000.0,12,Cetak Dokumen & Kertas A3
+P0891,296,1,10000.0,10000.0,1,Stiker & Label
+P0892,21,3,379000.0,126333.33,5,Banner & Large Format
+P0893,250,2,125000.0,62500.0,3,Stiker & Label
+P0894,295,1,96000.0,96000.0,1,Lainnya
+P0895,295,1,30000.0,30000.0,1,Merchandise & Stempel
+P0896,295,1,185000.0,185000.0,2,Banner & Large Format
+P0897,294,2,90000.0,45000.0,2,Jasa Desain
+P0898,295,1,240000.0,240000.0,1,Banner & Large Format
+P0899,295,1,115000.0,115000.0,2,Banner & Large Format
+P0900,295,1,165000.0,165000.0,2,Cetak Dokumen & Kertas A3
+P0901,61,4,158000.0,39500.0,4,Cetak Dokumen & Kertas A3
+P0902,169,3,220000.0,73333.33,6,Banner & Large Format
+P0903,294,1,30000.0,30000.0,1,Stiker & Label
+P0904,95,2,106250.0,53125.0,3,Banner & Large Format
+P0905,81,5,176000.0,35200.0,6,Cetak Dokumen & Kertas A3
+P0906,290,1,60000.0,60000.0,2,Banner & Large Format
+P0907,293,1,180000.0,180000.0,2,Merchandise & Stempel
+P0908,287,2,1000000.0,500000.0,6,Cetak Dokumen & Kertas A3
+P0909,293,1,245000.0,245000.0,3,Cetak Dokumen & Kertas A3
+P0910,292,1,133000.0,133000.0,2,Banner & Large Format
+P0911,292,2,55000.0,27500.0,2,Stiker & Label
+P0912,27,4,364800.0,91200.0,7,"Foto, Kanvas & Akrilik"
+P0913,291,1,545000.0,545000.0,4,Cetak Dokumen & Kertas A3
+P0914,291,1,80000.0,80000.0,1,Banner & Large Format
+P0915,36,13,3219000.0,247615.38,17,Banner & Large Format
+P0916,290,1,10000.0,10000.0,1,Stiker & Label
+P0917,290,1,85000.0,85000.0,2,Banner & Large Format
+P0918,290,1,15000.0,15000.0,1,Merchandise & Stempel
+P0919,113,3,410000.0,136666.67,4,Banner & Large Format
+P0920,289,1,15000.0,15000.0,1,Stiker & Label
+P0921,289,1,61200.0,61200.0,2,Banner & Large Format
+P0922,274,2,90000.0,45000.0,3,Banner & Large Format
+P0923,289,1,38000.0,38000.0,3,Banner & Large Format
+P0924,63,4,170000.0,42500.0,4,Banner & Large Format
+P0925,289,1,383000.0,383000.0,4,Banner & Large Format
+P0926,51,6,459000.0,76500.0,6,Banner & Large Format
+P0928,288,1,25000.0,25000.0,1,Jasa Desain
+P0929,251,1,140000.0,140000.0,1,Banner & Large Format
+P0930,132,2,460000.0,230000.0,4,Banner & Large Format
+P0931,256,10,450000.0,45000.0,14,Banner & Large Format
+P0932,78,2,64000.0,32000.0,2,Banner & Large Format
+P0933,287,1,567000.0,567000.0,4,Banner & Large Format
+P0934,286,1,40000.0,40000.0,1,Banner & Large Format
+P0935,286,1,45000.0,45000.0,2,Banner & Large Format
+P0936,288,1,825000.0,825000.0,1,Merchandise & Stempel
+P0937,286,1,24000.0,24000.0,1,Cetak Dokumen & Kertas A3
+P0938,285,1,92500.0,92500.0,2,Banner & Large Format
+P0939,285,1,800000.0,800000.0,1,Cetak Dokumen & Kertas A3
+P0940,285,1,162000.0,162000.0,1,Banner & Large Format
+P0941,284,1,520000.0,520000.0,4,Banner & Large Format
+P0942,284,1,90000.0,90000.0,2,Banner & Large Format
+P0943,283,2,40000.0,20000.0,2,Stiker & Label
+P0944,284,1,40000.0,40000.0,2,Banner & Large Format
+P0945,284,1,252050.0,252050.0,3,Stiker & Label
+P0947,284,1,155250.0,155250.0,2,Banner & Large Format
+P0949,283,1,85000.0,85000.0,2,Banner & Large Format
+P0951,283,1,30000.0,30000.0,1,Banner & Large Format
+P0952,283,1,1800000.0,1800000.0,1,Merchandise & Stempel
+P0953,282,1,50000.0,50000.0,1,Merchandise & Stempel
+P0954,72,3,487000.0,162333.33,4,Banner & Large Format
+P0955,269,2,165000.0,82500.0,4,Banner & Large Format
+P0956,282,1,50000.0,50000.0,2,Cetak Dokumen & Kertas A3
+P0957,282,1,335250.0,335250.0,2,Banner & Large Format
+P0958,100,3,160100.0,53366.67,6,Banner & Large Format
+P0959,282,1,85000.0,85000.0,2,Banner & Large Format
+P0960,281,1,90000.0,90000.0,3,Stiker & Label
+P0962,281,1,75000.0,75000.0,1,Lainnya
+P0963,281,1,60000.0,60000.0,1,Stiker & Label
+P0964,280,1,175600.0,175600.0,3,Banner & Large Format
+P0965,240,2,958000.0,479000.0,2,Banner & Large Format
+P0966,31,4,305000.0,76250.0,8,Banner & Large Format
+P0967,279,1,40000.0,40000.0,1,Banner & Large Format
+P0968,279,1,75000.0,75000.0,1,Banner & Large Format
+P0969,279,1,75000.0,75000.0,1,Banner & Large Format
+P0971,279,1,20000.0,20000.0,1,Cetak Dokumen & Kertas A3
+P0972,279,1,75000.0,75000.0,1,Banner & Large Format
+P0973,15,5,1330000.0,266000.0,7,Banner & Large Format
+P0974,275,2,82000.0,41000.0,3,Banner & Large Format
+P0975,279,1,75000.0,75000.0,1,Banner & Large Format
+P0976,254,3,397000.0,132333.33,4,Cetak Dokumen & Kertas A3
+P0977,115,2,130000.0,65000.0,3,"Foto, Kanvas & Akrilik"
+P0978,278,1,34500.0,34500.0,1,Cetak Dokumen & Kertas A3
+P0979,278,1,75000.0,75000.0,1,Banner & Large Format
+P0980,278,1,495000.0,495000.0,4,Banner & Large Format
+P0981,278,1,85000.0,85000.0,1,Lainnya
+P0982,278,1,60000.0,60000.0,1,Banner & Large Format
+P0983,178,6,341000.0,56833.33,7,Banner & Large Format
+P0984,278,1,75000.0,75000.0,1,Banner & Large Format
+P0985,278,1,160000.0,160000.0,1,Banner & Large Format
+P0986,278,1,120000.0,120000.0,1,Banner & Large Format
+P0987,278,1,75000.0,75000.0,1,Banner & Large Format
+P0988,277,1,60000.0,60000.0,1,Banner & Large Format
+P0989,277,1,202000.0,202000.0,2,Banner & Large Format
+P0990,26,5,1176500.0,235300.0,7,Banner & Large Format
+P0991,277,2,165000.0,82500.0,2,Banner & Large Format
+P0992,277,2,115000.0,57500.0,2,Banner & Large Format
+P0993,277,1,75000.0,75000.0,1,Banner & Large Format
+P0994,277,1,90000.0,90000.0,1,Banner & Large Format
+P0995,276,1,252000.0,252000.0,2,Cetak Dokumen & Kertas A3
+P0996,276,1,75000.0,75000.0,1,Banner & Large Format
+P0997,19,3,195000.0,65000.0,3,Banner & Large Format
+P0998,276,1,70000.0,70000.0,1,Banner & Large Format
+P1000,276,1,75000.0,75000.0,1,Banner & Large Format
+P1001,243,4,408000.0,102000.0,4,Banner & Large Format
+P1002,275,1,115000.0,115000.0,2,Banner & Large Format
+P1003,275,1,225000.0,225000.0,1,Lainnya
+P1004,275,1,180000.0,180000.0,2,Banner & Large Format
+P1005,11,2,317200.0,158600.0,4,Cetak Dokumen & Kertas A3
+P1006,275,1,35000.0,35000.0,2,Banner & Large Format
+P1007,275,1,75000.0,75000.0,1,Banner & Large Format
+P1008,275,1,75000.0,75000.0,1,Banner & Large Format
+P1009,266,3,238250.0,79416.67,3,Stiker & Label
+P1010,269,2,478000.0,239000.0,2,Banner & Large Format
+P1011,273,2,35000.0,17500.0,2,"Foto, Kanvas & Akrilik"
+P1012,236,2,114000.0,57000.0,2,Banner & Large Format
+P1013,237,7,2162664.0,308952.0,18,Banner & Large Format
+P1014,273,1,75000.0,75000.0,1,Banner & Large Format
+P1015,256,2,224500.0,112250.0,4,Banner & Large Format
+P1016,273,1,125000.0,125000.0,2,Merchandise & Stempel
+P1017,272,1,340000.0,340000.0,1,Lainnya
+P1019,25,3,394000.0,131333.33,5,Banner & Large Format
+P1020,266,2,60000.0,30000.0,2,Stiker & Label
+P1021,272,1,224000.0,224000.0,1,Banner & Large Format
+P1022,245,2,79000.0,39500.0,3,Banner & Large Format
+P1023,270,2,200000.0,100000.0,6,Banner & Large Format
+P1024,91,5,897000.0,179400.0,9,Banner & Large Format
+P1025,269,2,150000.0,75000.0,3,Banner & Large Format
+P1026,271,1,202500.0,202500.0,1,Banner & Large Format
+P1027,219,2,45500.0,22750.0,3,Cetak Dokumen & Kertas A3
+P1028,270,1,112500.0,112500.0,1,Banner & Large Format
+P1029,249,3,468000.0,156000.0,5,Banner & Large Format
+P1030,270,1,60000.0,60000.0,1,Merchandise & Stempel
+P1031,269,1,95000.0,95000.0,2,Banner & Large Format
+P1032,269,1,110000.0,110000.0,2,Banner & Large Format
+P1033,269,1,808000.0,808000.0,4,Banner & Large Format
+P1035,116,4,220000.0,55000.0,5,Banner & Large Format
+P1037,269,1,91000.0,91000.0,3,Banner & Large Format
+P1038,268,1,20000.0,20000.0,1,Banner & Large Format
+P1039,268,1,54200.0,54200.0,2,Banner & Large Format
+P1042,136,3,699200.0,233066.67,5,Banner & Large Format
+P1043,185,3,139000.0,46333.33,6,Banner & Large Format
+P1044,267,1,80000.0,80000.0,1,Banner & Large Format
+P1045,267,3,1538000.0,512666.67,4,Cetak Dokumen & Kertas A3
+P1046,267,1,160000.0,160000.0,1,Banner & Large Format
+P1047,36,2,33000.0,16500.0,2,Banner & Large Format
+P1048,266,2,120000.0,60000.0,2,Banner & Large Format
+P1049,267,1,280000.0,280000.0,1,"Foto, Kanvas & Akrilik"
+P1050,265,3,152000.0,50666.67,6,Banner & Large Format
+P1051,267,1,152000.0,152000.0,1,Merchandise & Stempel
+P1053,141,20,1534500.0,76725.0,22,Merchandise & Stempel
+P1054,68,4,361400.0,90350.0,7,Cetak Dokumen & Kertas A3
+P1055,266,1,30000.0,30000.0,1,Banner & Large Format
+P1057,265,1,80000.0,80000.0,1,Banner & Large Format
+P1058,221,4,307000.0,76750.0,7,Cetak Dokumen & Kertas A3
+P1059,265,2,114000.0,57000.0,2,Banner & Large Format
+P1060,265,1,160000.0,160000.0,1,Banner & Large Format
+P1062,265,1,250000.0,250000.0,1,Cetak Dokumen & Kertas A3
+P1063,265,1,80000.0,80000.0,1,Banner & Large Format
+P1064,265,1,20000.0,20000.0,1,Banner & Large Format
+P1065,265,1,115000.0,115000.0,2,Banner & Large Format
+P1066,180,4,420000.0,105000.0,6,Banner & Large Format
+P1067,150,5,12492000.0,2498400.0,8,Banner & Large Format
+P1068,264,1,114000.0,114000.0,3,Banner & Large Format
+P1069,264,1,30000.0,30000.0,1,Banner & Large Format
+P1070,78,4,161000.0,40250.0,4,Banner & Large Format
+P1072,264,1,40000.0,40000.0,1,Banner & Large Format
+P1073,11,5,552000.0,110400.0,6,Banner & Large Format
+P1074,263,1,78000.0,78000.0,1,Stiker & Label
+P1075,263,1,40000.0,40000.0,1,Banner & Large Format
+P1076,130,4,429000.0,107250.0,8,Stiker & Label
+P1077,263,1,75000.0,75000.0,1,Merchandise & Stempel
+P1078,4,2,200000.0,100000.0,2,Banner & Large Format
+P1079,263,1,180000.0,180000.0,3,Merchandise & Stempel
+P1080,263,1,40000.0,40000.0,1,Banner & Large Format
+P1081,263,1,60000.0,60000.0,1,Banner & Large Format
+P1082,263,1,100000.0,100000.0,1,Banner & Large Format
+P1083,262,1,90000.0,90000.0,1,Banner & Large Format
+P1084,262,1,80000.0,80000.0,1,Banner & Large Format
+P1085,262,1,90000.0,90000.0,1,Banner & Large Format
+P1086,262,1,120000.0,120000.0,1,Merchandise & Stempel
+P1087,262,5,466050.0,93210.0,8,Banner & Large Format
+P1088,109,2,110000.0,55000.0,2,Banner & Large Format
+P1089,105,4,202500.0,50625.0,4,Banner & Large Format
+P1090,261,1,30000.0,30000.0,1,Banner & Large Format
+P1091,49,5,444000.0,88800.0,7,Banner & Large Format
+P1092,10,5,335000.0,67000.0,6,Cetak Dokumen & Kertas A3
+P1094,150,2,215000.0,107500.0,3,Banner & Large Format
+P1096,261,1,120000.0,120000.0,1,Banner & Large Format
+P1098,130,9,1888000.0,209777.78,13,Banner & Large Format
+P1100,260,1,340000.0,340000.0,3,Banner & Large Format
+P1101,260,1,40000.0,40000.0,1,Banner & Large Format
+P1102,260,1,112000.0,112000.0,2,Banner & Large Format
+P1103,260,1,80000.0,80000.0,1,Banner & Large Format
+P1104,178,4,192500.0,48125.0,4,Stiker & Label
+P1105,28,4,346000.0,86500.0,9,Banner & Large Format
+P1106,98,2,40000.0,20000.0,2,Banner & Large Format
+P1107,251,2,175000.0,87500.0,3,Banner & Large Format
+P1108,258,2,418600.0,209300.0,6,Stiker & Label
+P1109,100,2,198000.0,99000.0,4,Banner & Large Format
+P1110,259,1,15000.0,15000.0,1,Stiker & Label
+P1111,259,1,40000.0,40000.0,1,Banner & Large Format
+P1112,259,1,49000.0,49000.0,2,Banner & Large Format
+P1113,258,1,65000.0,65000.0,1,Stiker & Label
+P1114,248,2,220000.0,110000.0,3,Stiker & Label
+P1115,186,5,319000.0,63800.0,8,Banner & Large Format
+P1116,258,1,76000.0,76000.0,1,Banner & Large Format
+P1117,246,3,60000.0,20000.0,3,Banner & Large Format
+P1118,258,1,10000.0,10000.0,1,Cetak Dokumen & Kertas A3
+P1119,258,1,49000.0,49000.0,2,Banner & Large Format
+P1120,257,1,32000.0,32000.0,1,Banner & Large Format
+P1121,257,1,40000.0,40000.0,1,Stiker & Label
+P1122,257,1,85000.0,85000.0,2,Banner & Large Format
+P1123,257,1,440000.0,440000.0,5,Banner & Large Format
+P1124,257,1,13000.0,13000.0,1,Stiker & Label
+P1125,255,2,1015000.0,507500.0,2,Banner & Large Format
+P1127,256,1,26000.0,26000.0,1,Stiker & Label
+P1128,135,2,183000.0,91500.0,2,Cetak Dokumen & Kertas A3
+P1129,104,11,1042000.0,94727.27,13,Banner & Large Format
+P1130,246,2,52000.0,26000.0,2,Stiker & Label
+P1131,256,1,15000.0,15000.0,1,Merchandise & Stempel
+P1132,2,6,1231000.0,205166.67,7,Banner & Large Format
+P1133,256,1,134000.0,134000.0,2,Cetak Dokumen & Kertas A3
+P1134,182,10,1015000.0,101500.0,12,Banner & Large Format
+P1136,256,1,110000.0,110000.0,2,Banner & Large Format
+P1137,20,6,3050000.0,508333.33,7,Banner & Large Format
+P1138,61,9,2030000.0,225555.56,13,Stiker & Label
+P1139,255,1,26000.0,26000.0,1,Stiker & Label
+P1140,255,1,30000.0,30000.0,1,Merchandise & Stempel
+P1141,254,1,180000.0,180000.0,1,Banner & Large Format
+P1142,254,1,228000.0,228000.0,1,Banner & Large Format
+P1143,254,1,88000.0,88000.0,1,Banner & Large Format
+P1144,112,4,340000.0,85000.0,4,Banner & Large Format
+P1145,254,1,40000.0,40000.0,1,Banner & Large Format
+P1146,254,1,10000.0,10000.0,1,Cetak Dokumen & Kertas A3
+P1147,254,1,32000.0,32000.0,1,Banner & Large Format
+P1148,254,1,218000.0,218000.0,3,Banner & Large Format
+P1149,253,1,135550.0,135550.0,2,Cetak Dokumen & Kertas A3
+P1150,192,2,270000.0,135000.0,2,Banner & Large Format
+P1151,253,1,105000.0,105000.0,2,Banner & Large Format
+P1152,253,1,202500.0,202500.0,1,Banner & Large Format
+P1153,253,1,40000.0,40000.0,1,Banner & Large Format
+P1154,253,1,38000.0,38000.0,3,Finishing & Aksesoris
+P1155,252,1,10000.0,10000.0,1,Cetak Dokumen & Kertas A3
+P1156,70,5,1120000.0,224000.0,5,Banner & Large Format
+P1157,252,1,20000.0,20000.0,1,Stiker & Label
+P1158,252,1,170000.0,170000.0,2,Banner & Large Format
+P1159,251,1,49000.0,49000.0,2,Banner & Large Format
+P1160,251,1,20000.0,20000.0,1,Banner & Large Format
+P1161,251,1,20000.0,20000.0,2,Cetak Dokumen & Kertas A3
+P1162,251,1,90000.0,90000.0,1,Banner & Large Format
+P1163,250,1,20000.0,20000.0,1,Banner & Large Format
+P1164,250,1,80000.0,80000.0,2,Banner & Large Format
+P1165,250,1,20000.0,20000.0,1,Merchandise & Stempel
+P1166,9,6,654000.0,109000.0,7,Banner & Large Format
+P1167,239,3,220000.0,73333.33,3,Banner & Large Format
+P1168,250,1,24000.0,24000.0,1,Cetak Dokumen & Kertas A3
+P1169,250,1,140000.0,140000.0,1,Cetak Dokumen & Kertas A3
+P1170,91,2,122000.0,61000.0,3,Stiker & Label
+P1171,249,1,65000.0,65000.0,1,Merchandise & Stempel
+P1172,229,2,188000.0,94000.0,2,Banner & Large Format
+P1173,249,1,32000.0,32000.0,1,Banner & Large Format
+P1174,249,1,235000.0,235000.0,2,Banner & Large Format
+P1175,249,1,76000.0,76000.0,3,Banner & Large Format
+P1176,249,1,10000.0,10000.0,1,Cetak Dokumen & Kertas A3
+P1177,249,1,75000.0,75000.0,2,Lainnya
+P1179,249,1,10000.0,10000.0,1,Cetak Dokumen & Kertas A3
+P1180,248,1,10000.0,10000.0,1,"Foto, Kanvas & Akrilik"
+P1181,248,2,494000.0,247000.0,4,Banner & Large Format
+P1184,248,1,60000.0,60000.0,1,Banner & Large Format
+P1185,248,1,114000.0,114000.0,2,Banner & Large Format
+P1186,247,1,40000.0,40000.0,3,Banner & Large Format
+P1187,247,1,85000.0,85000.0,2,Banner & Large Format
+P1188,39,9,441000.0,49000.0,14,Stiker & Label
+P1189,247,1,205000.0,205000.0,2,Banner & Large Format
+P1190,247,1,60000.0,60000.0,1,Merchandise & Stempel
+P1191,247,1,24000.0,24000.0,1,Banner & Large Format
+P1192,159,3,89000.0,29666.67,6,Stiker & Label
+P1193,246,1,20000.0,20000.0,1,Banner & Large Format
+P1194,246,2,207305.0,103652.5,5,Stiker & Label
+P1195,246,1,100000.0,100000.0,1,Banner & Large Format
+P1196,245,2,180000.0,90000.0,3,Banner & Large Format
+P1198,245,1,44000.0,44000.0,1,Banner & Large Format
+P1199,102,5,544000.0,108800.0,10,Banner & Large Format
+P1200,245,1,60000.0,60000.0,1,Banner & Large Format
+P1201,244,1,15000.0,15000.0,1,Merchandise & Stempel
+P1202,244,1,56000.0,56000.0,1,Stiker & Label
+P1203,244,1,40000.0,40000.0,2,Banner & Large Format
+P1204,244,1,60000.0,60000.0,1,Merchandise & Stempel
+P1206,244,1,285000.0,285000.0,3,Banner & Large Format
+P1207,244,1,78000.0,78000.0,1,Stiker & Label
+P1208,244,1,416000.0,416000.0,3,Banner & Large Format
+P1209,244,1,92000.0,92000.0,1,Stiker & Label
+P1210,244,1,176000.0,176000.0,1,Cetak Dokumen & Kertas A3
+P1212,243,1,45000.0,45000.0,2,Banner & Large Format
+P1213,243,1,60000.0,60000.0,1,Banner & Large Format
+P1214,135,2,360000.0,180000.0,2,Lainnya
+P1215,243,1,175000.0,175000.0,3,Banner & Large Format
+P1217,242,1,260000.0,260000.0,1,Stiker & Label
+P1218,242,1,700000.0,700000.0,3,Banner & Large Format
+P1219,242,1,240000.0,240000.0,1,Banner & Large Format
+P1220,96,8,185000.0,23125.0,8,Stiker & Label
+P1221,242,1,25000.0,25000.0,1,Stiker & Label
+P1222,241,2,62000.0,31000.0,2,Banner & Large Format
+P1223,241,1,35000.0,35000.0,1,Cetak Dokumen & Kertas A3
+P1224,241,1,52000.0,52000.0,1,Stiker & Label
+P1225,241,1,13000.0,13000.0,1,Stiker & Label
+P1226,241,1,65000.0,65000.0,1,Stiker & Label
+P1227,240,2,147000.0,73500.0,3,Banner & Large Format
+P1228,241,1,510000.0,510000.0,2,Cetak Dokumen & Kertas A3
+P1229,77,2,198000.0,99000.0,2,Banner & Large Format
+P1230,240,1,24000.0,24000.0,1,Banner & Large Format
+P1231,240,1,80000.0,80000.0,2,Banner & Large Format
+P1232,239,1,55000.0,55000.0,2,Banner & Large Format
+P1233,228,2,54000.0,27000.0,2,Stiker & Label
+P1234,96,6,2005500.0,334250.0,8,Merchandise & Stempel
+P1235,239,1,90000.0,90000.0,1,Banner & Large Format
+P1236,196,3,362000.0,120666.67,4,Stiker & Label
+P1237,239,1,30000.0,30000.0,1,Banner & Large Format
+P1238,156,6,703800.0,117300.0,16,Banner & Large Format
+P1240,231,2,104000.0,52000.0,2,Stiker & Label
+P1241,106,7,3705000.0,529285.71,9,Cetak Dokumen & Kertas A3
+P1242,146,1,75000.0,75000.0,1,Banner & Large Format
+P1243,237,2,68000.0,34000.0,2,Stiker & Label
+P1244,237,1,218000.0,218000.0,2,Banner & Large Format
+P1245,19,3,276000.0,92000.0,4,Stiker & Label
+P1246,237,1,15000.0,15000.0,1,Merchandise & Stempel
+P1247,237,1,26000.0,26000.0,1,Banner & Large Format
+P1248,237,1,1350000.0,1350000.0,1,Lainnya
+P1249,237,1,104000.0,104000.0,1,Stiker & Label
+P1251,40,2,790000.0,395000.0,2,Cetak Dokumen & Kertas A3
+P1252,65,4,1260000.0,315000.0,6,Banner & Large Format
+P1253,236,1,180000.0,180000.0,1,Stiker & Label
+P1254,10,6,391000.0,65166.67,6,Stiker & Label
+P1255,229,2,220000.0,110000.0,4,Cetak Dokumen & Kertas A3
+P1256,234,2,100000.0,50000.0,2,Banner & Large Format
+P1257,235,1,102000.0,102000.0,2,Finishing & Aksesoris
+P1259,234,1,290000.0,290000.0,2,Banner & Large Format
+P1260,192,2,205000.0,102500.0,3,Stiker & Label
+P1261,121,3,120000.0,40000.0,3,Stiker & Label
+P1262,72,7,405000.0,57857.14,7,Stiker & Label
+P1263,42,6,550000.0,91666.67,7,Banner & Large Format
+P1264,233,1,60000.0,60000.0,1,Stiker & Label
+P1265,233,2,66000.0,33000.0,2,Banner & Large Format
+P1267,233,1,60000.0,60000.0,1,Lainnya
+P1268,232,1,30000.0,30000.0,1,Banner & Large Format
+P1269,232,1,144000.0,144000.0,1,Merchandise & Stempel
+P1270,232,1,202500.0,202500.0,1,Cetak Dokumen & Kertas A3
+P1271,232,2,409000.0,204500.0,3,Banner & Large Format
+P1272,232,2,155000.0,77500.0,3,Banner & Large Format
+P1273,232,1,90000.0,90000.0,1,Banner & Large Format
+P1275,232,1,32000.0,32000.0,1,Banner & Large Format
+P1276,199,2,90000.0,45000.0,2,Banner & Large Format
+P1277,231,1,56000.0,56000.0,1,Cetak Dokumen & Kertas A3
+P1279,206,2,354000.0,177000.0,4,Banner & Large Format
+P1280,230,1,200000.0,200000.0,1,Banner & Large Format
+P1281,229,2,132000.0,66000.0,2,Banner & Large Format
+P1282,230,1,26000.0,26000.0,1,Stiker & Label
+P1283,230,1,65000.0,65000.0,2,Banner & Large Format
+P1284,230,1,1260000.0,1260000.0,1,Lainnya
+P1285,230,1,130000.0,130000.0,2,Banner & Large Format
+P1286,111,1,210000.0,210000.0,1,Banner & Large Format
+P1287,230,1,48000.0,48000.0,1,Stiker & Label
+P1288,229,1,115000.0,115000.0,2,Banner & Large Format
+P1290,81,1,40000.0,40000.0,1,Banner & Large Format
+P1291,149,2,300000.0,150000.0,3,Banner & Large Format
+P1292,171,4,370410.0,92602.5,10,Stiker & Label
+P1293,147,3,130000.0,43333.33,3,Stiker & Label
+P1294,228,1,30000.0,30000.0,1,Merchandise & Stempel
+P1295,52,2,100000.0,50000.0,3,Banner & Large Format
+P1296,228,1,525000.0,525000.0,2,"Foto, Kanvas & Akrilik"
+P1297,228,1,90000.0,90000.0,2,Jasa Desain
+P1298,228,1,46000.0,46000.0,1,Banner & Large Format
+P1299,228,1,44000.0,44000.0,1,Stiker & Label
+P1300,227,1,40000.0,40000.0,2,Jasa Desain
+P1301,227,1,312500.0,312500.0,2,Jasa Desain
+P1302,87,3,595000.0,198333.33,6,Banner & Large Format
+P1303,227,1,240000.0,240000.0,1,Banner & Large Format
+P1304,227,1,118000.0,118000.0,2,Banner & Large Format
+P1305,226,1,75000.0,75000.0,1,Stiker & Label
+P1307,184,2,63000.0,31500.0,3,Banner & Large Format
+P1308,226,1,30000.0,30000.0,2,Cetak Dokumen & Kertas A3
+P1309,225,1,26000.0,26000.0,1,Stiker & Label
+P1310,225,1,125000.0,125000.0,1,Cetak Dokumen & Kertas A3
+P1311,225,1,39000.0,39000.0,1,Stiker & Label
+P1312,225,1,150000.0,150000.0,1,Stiker & Label
+P1313,224,1,20000.0,20000.0,1,Stiker & Label
+P1314,224,1,65000.0,65000.0,1,Stiker & Label
+P1315,224,1,60000.0,60000.0,1,Banner & Large Format
+P1316,162,2,80000.0,40000.0,2,Banner & Large Format
+P1317,223,1,90000.0,90000.0,1,Banner & Large Format
+P1318,140,2,265000.0,132500.0,3,Banner & Large Format
+P1319,117,2,55000.0,27500.0,2,Stiker & Label
+P1320,223,1,36000.0,36000.0,2,Cetak Dokumen & Kertas A3
+P1321,72,2,105000.0,52500.0,2,Stiker & Label
+P1322,223,1,13000.0,13000.0,1,Stiker & Label
+P1324,178,2,465000.0,232500.0,4,Merchandise & Stempel
+P1325,220,2,195000.0,97500.0,3,Banner & Large Format
+P1326,221,3,532500.0,177500.0,8,Cetak Dokumen & Kertas A3
+P1327,221,1,144000.0,144000.0,1,Banner & Large Format
+P1328,221,1,10000.0,10000.0,1,"Foto, Kanvas & Akrilik"
+P1329,221,1,105000.0,105000.0,2,Banner & Large Format
+P1330,221,1,108000.0,108000.0,2,Finishing & Aksesoris
+P1331,88,5,258000.0,51600.0,5,Banner & Large Format
+P1332,220,1,456000.0,456000.0,1,Cetak Dokumen & Kertas A3
+P1333,220,1,10000.0,10000.0,1,Cetak Dokumen & Kertas A3
+P1334,219,1,120000.0,120000.0,1,Cetak Dokumen & Kertas A3
+P1335,219,1,35000.0,35000.0,2,Cetak Dokumen & Kertas A3
+P1336,219,1,80000.0,80000.0,1,Stiker & Label
+P1337,218,1,468000.0,468000.0,1,Banner & Large Format
+P1338,58,6,354250.0,59041.67,6,Banner & Large Format
+P1339,218,1,100000.0,100000.0,1,Banner & Large Format
+P1340,208,1,10000.0,10000.0,1,Stiker & Label
+P1341,208,1,125760.0,125760.0,1,Stiker & Label
+P1342,156,5,360000.0,72000.0,7,Banner & Large Format
+P1343,124,2,75000.0,37500.0,3,Banner & Large Format
+P1344,207,1,560000.0,560000.0,1,Cetak Dokumen & Kertas A3
+P1345,192,2,134000.0,67000.0,4,Banner & Large Format
+P1346,207,1,13000.0,13000.0,1,Stiker & Label
+P1347,198,2,3165000.0,1582500.0,7,"Foto, Kanvas & Akrilik"
+P1348,95,5,279000.0,55800.0,5,Merchandise & Stempel
+P1349,206,1,25000.0,25000.0,1,Lainnya
+P1350,206,1,120000.0,120000.0,1,Stiker & Label
+P1351,205,1,15000.0,15000.0,3,"Foto, Kanvas & Akrilik"
+P1352,205,1,85000.0,85000.0,2,Banner & Large Format
+P1353,205,1,65000.0,65000.0,2,Banner & Large Format
+P1354,203,2,80000.0,40000.0,2,Stiker & Label
+P1355,205,1,20000.0,20000.0,1,Stiker & Label
+P1356,205,1,10000.0,10000.0,1,Stiker & Label
+P1357,204,1,85000.0,85000.0,2,Banner & Large Format
+P1358,204,1,85000.0,85000.0,1,Stiker & Label
+P1359,204,1,72000.0,72000.0,1,Banner & Large Format
+P1360,183,2,30000.0,15000.0,3,Finishing & Aksesoris
+P1361,204,1,48000.0,48000.0,1,Stiker & Label
+P1364,204,1,60000.0,60000.0,2,Banner & Large Format
+P1365,203,1,145000.0,145000.0,2,Banner & Large Format
+P1366,70,7,740000.0,105714.29,13,Banner & Large Format
+P1367,203,1,18000.0,18000.0,2,Cetak Dokumen & Kertas A3
+P1368,203,1,360000.0,360000.0,1,Banner & Large Format
+P1369,203,1,90000.0,90000.0,1,Banner & Large Format
+P1370,199,2,285000.0,142500.0,2,Banner & Large Format
+P1371,202,1,30000.0,30000.0,1,Lainnya
+P1373,202,1,30000.0,30000.0,1,Banner & Large Format
+P1374,202,1,30000.0,30000.0,1,Lainnya
+P1375,202,1,216000.0,216000.0,1,Banner & Large Format
+P1376,136,3,393000.0,131000.0,3,Banner & Large Format
+P1377,202,1,35000.0,35000.0,1,Lainnya
+P1378,200,2,470000.0,235000.0,3,Banner & Large Format
+P1379,194,2,70000.0,35000.0,2,Lainnya
+P1380,202,1,90000.0,90000.0,1,Banner & Large Format
+P1381,202,1,20000.0,20000.0,1,Banner & Large Format
+P1382,187,2,225000.0,112500.0,4,Stiker & Label
+P1383,201,1,236000.0,236000.0,3,Banner & Large Format
+P1384,201,1,40000.0,40000.0,1,Banner & Large Format
+P1385,201,1,39500.0,39500.0,2,Cetak Dokumen & Kertas A3
+P1386,201,2,155000.0,77500.0,2,Banner & Large Format
+P1388,22,6,464000.0,77333.33,9,Banner & Large Format
+P1389,200,2,66000.0,33000.0,3,Banner & Large Format
+P1391,200,1,20000.0,20000.0,1,Stiker & Label
+P1392,200,1,40000.0,40000.0,2,Banner & Large Format
+P1395,199,1,34000.0,34000.0,2,Banner & Large Format
+P1396,196,5,208800.0,41760.0,6,Banner & Large Format
+P1397,199,1,50000.0,50000.0,1,Banner & Large Format
+P1398,114,3,160000.0,53333.33,4,Banner & Large Format
+P1399,198,1,25000.0,25000.0,1,Stiker & Label
+P1400,198,1,105000.0,105000.0,2,Banner & Large Format
+P1401,198,1,60000.0,60000.0,1,Banner & Large Format
+P1402,59,3,310000.0,103333.33,7,Stiker & Label
+P1403,197,1,120000.0,120000.0,1,Banner & Large Format
+P1404,197,1,30000.0,30000.0,2,Stiker & Label
+P1405,32,12,5976800.0,498066.67,24,Banner & Large Format
+P1406,197,1,40000.0,40000.0,1,Banner & Large Format
+P1408,196,1,80000.0,80000.0,2,Banner & Large Format
+P1409,196,1,126000.0,126000.0,3,Banner & Large Format
+P1410,138,8,1414000.0,176750.0,11,Banner & Large Format
+P1411,195,1,60000.0,60000.0,1,Banner & Large Format
+P1412,195,1,120000.0,120000.0,1,Banner & Large Format
+P1413,195,1,40000.0,40000.0,2,Banner & Large Format
+P1414,97,2,340000.0,170000.0,2,Banner & Large Format
+P1415,195,1,72000.0,72000.0,1,Banner & Large Format
+P1416,195,1,85000.0,85000.0,2,Banner & Large Format
+P1417,195,4,410000.0,102500.0,7,Banner & Large Format
+P1418,195,1,168000.0,168000.0,2,Banner & Large Format
+P1419,150,3,320000.0,106666.67,4,Stiker & Label
+P1420,75,5,849000.0,169800.0,10,Banner & Large Format
+P1421,193,1,90000.0,90000.0,1,Banner & Large Format
+P1422,193,1,15000.0,15000.0,1,Lainnya
+P1423,193,1,275000.0,275000.0,2,Cetak Dokumen & Kertas A3
+P1424,193,1,18000.0,18000.0,2,Cetak Dokumen & Kertas A3
+P1425,193,2,142000.0,71000.0,4,Cetak Dokumen & Kertas A3
+P1426,193,1,130000.0,130000.0,1,Merchandise & Stempel
+P1427,192,1,210000.0,210000.0,2,Banner & Large Format
+P1428,192,1,20000.0,20000.0,1,Cetak Dokumen & Kertas A3
+P1429,190,2,171000.0,85500.0,4,Banner & Large Format
+P1430,192,1,85000.0,85000.0,2,Banner & Large Format
+P1431,192,1,45000.0,45000.0,2,Stiker & Label
+P1432,192,1,32000.0,32000.0,1,Banner & Large Format
+P1433,4,3,184200.0,61400.0,3,Banner & Large Format
+P1434,191,1,49000.0,49000.0,2,Banner & Large Format
+P1435,80,3,425000.0,141666.67,3,Banner & Large Format
+P1436,14,3,738000.0,246000.0,5,Stiker & Label
+P1437,191,1,170000.0,170000.0,1,Banner & Large Format
+P1438,191,1,80000.0,80000.0,1,Stiker & Label
+P1439,191,1,120000.0,120000.0,1,Banner & Large Format
+P1441,45,2,196000.0,98000.0,4,Stiker & Label
+P1442,168,3,84000.0,28000.0,3,Stiker & Label
+P1443,164,4,175000.0,43750.0,4,Cetak Dokumen & Kertas A3
+P1444,67,2,64000.0,32000.0,2,Banner & Large Format
+P1445,190,2,146000.0,73000.0,4,Banner & Large Format
+P1446,190,1,105000.0,105000.0,3,Cetak Dokumen & Kertas A3
+P1447,189,1,35000.0,35000.0,1,Lainnya
+P1448,189,1,190000.0,190000.0,1,Stiker & Label
+P1449,189,1,155000.0,155000.0,4,Banner & Large Format
+P1450,189,1,35000.0,35000.0,1,Lainnya
+P1452,50,8,770000.0,96250.0,10,Banner & Large Format
+P1453,188,1,60000.0,60000.0,1,Stiker & Label
+P1454,8,4,270000.0,67500.0,4,Banner & Large Format
+P1455,188,4,185000.0,46250.0,5,Stiker & Label
+P1456,188,1,240000.0,240000.0,1,Banner & Large Format
+P1457,188,1,144000.0,144000.0,1,Banner & Large Format
+P1458,188,1,30000.0,30000.0,1,Banner & Large Format
+P1459,188,2,30000.0,15000.0,2,Stiker & Label
+P1461,185,2,146000.0,73000.0,2,Banner & Large Format
+P1462,188,1,26000.0,26000.0,1,Stiker & Label
+P1463,187,1,40000.0,40000.0,2,Jasa Desain
+P1464,187,1,85000.0,85000.0,3,Banner & Large Format
+P1466,187,1,90000.0,90000.0,1,Banner & Large Format
+P1467,89,2,411000.0,205500.0,2,Banner & Large Format
+P1468,92,4,1140000.0,285000.0,7,Banner & Large Format
+P1469,184,2,60000.0,30000.0,4,Finishing & Aksesoris
+P1470,185,1,65000.0,65000.0,1,Merchandise & Stempel
+P1471,9,11,859500.0,78136.36,20,Stiker & Label
+P1472,185,1,72000.0,72000.0,1,Banner & Large Format
+P1473,185,1,20000.0,20000.0,1,Banner & Large Format
+P1474,184,1,65000.0,65000.0,1,Merchandise & Stempel
+P1475,184,1,228000.0,228000.0,4,Banner & Large Format
+P1476,184,1,20000.0,20000.0,1,Banner & Large Format
+P1478,184,1,270000.0,270000.0,5,Banner & Large Format
+P1480,184,1,20000.0,20000.0,1,Banner & Large Format
+P1481,89,3,86000.0,28666.67,3,Stiker & Label
+P1482,32,3,185000.0,61666.67,4,Banner & Large Format
+P1483,183,1,114000.0,114000.0,1,Cetak Dokumen & Kertas A3
+P1484,183,1,305000.0,305000.0,4,Banner & Large Format
+P1485,183,1,185000.0,185000.0,2,Banner & Large Format
+P1486,183,1,13000.0,13000.0,1,Stiker & Label
+P1487,183,1,60000.0,60000.0,1,Banner & Large Format
+P1488,59,22,1009075.0,45867.05,33,Cetak Dokumen & Kertas A3
+P1489,180,1,95000.0,95000.0,1,Stiker & Label
+P1491,131,3,125000.0,41666.67,5,Cetak Dokumen & Kertas A3
+P1492,182,1,80000.0,80000.0,1,Banner & Large Format
+P1493,181,1,160000.0,160000.0,1,Banner & Large Format
+P1494,181,1,80000.0,80000.0,1,Banner & Large Format
+P1495,174,2,120000.0,60000.0,2,Banner & Large Format
+P1496,181,1,160000.0,160000.0,1,Banner & Large Format
+P1498,181,1,40000.0,40000.0,1,Banner & Large Format
+P1499,181,1,40000.0,40000.0,1,Cetak Dokumen & Kertas A3
+P1500,53,5,1204000.0,240800.0,7,Banner & Large Format
+P1501,180,1,120000.0,120000.0,1,Banner & Large Format
+P1502,164,5,965600.0,193120.0,12,Jasa Desain
+P1504,180,2,558000.0,279000.0,3,Stiker & Label
+P1505,39,3,185000.0,61666.67,4,Banner & Large Format
+P1506,179,1,65000.0,65000.0,1,Merchandise & Stempel
+P1507,179,1,80000.0,80000.0,1,Banner & Large Format
+P1508,179,1,20000.0,20000.0,1,Banner & Large Format
+P1509,179,1,80000.0,80000.0,1,Banner & Large Format
+P1510,74,2,948500.0,474250.0,11,Banner & Large Format
+P1511,179,1,80000.0,80000.0,1,Banner & Large Format
+P1512,178,1,495300.0,495300.0,3,Banner & Large Format
+P1513,178,1,18000.0,18000.0,2,Finishing & Aksesoris
+P1514,1,9,406000.0,45111.11,10,Banner & Large Format
+P1515,142,4,120000.0,30000.0,4,Banner & Large Format
+P1516,178,1,320000.0,320000.0,2,Banner & Large Format
+P1517,178,1,40000.0,40000.0,1,Banner & Large Format
+P1518,178,1,90000.0,90000.0,1,Banner & Large Format
+P1519,178,1,90000.0,90000.0,1,Banner & Large Format
+P1520,178,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P1521,178,1,200000.0,200000.0,1,Stiker & Label
+P1522,177,1,10000.0,10000.0,1,Stiker & Label
+P1523,177,1,175000.0,175000.0,3,Banner & Large Format
+P1524,1,3,80000.0,26666.67,3,Stiker & Label
+P1525,176,3,313000.0,104333.33,7,Banner & Large Format
+P1526,56,2,70000.0,35000.0,2,Banner & Large Format
+P1527,36,6,2186500.0,364416.67,10,Banner & Large Format
+P1528,177,1,75000.0,75000.0,1,Merchandise & Stempel
+P1529,176,1,30000.0,30000.0,2,Cetak Dokumen & Kertas A3
+P1530,172,2,140000.0,70000.0,2,Banner & Large Format
+P1531,127,3,176000.0,58666.67,5,Banner & Large Format
+P1532,109,2,100000.0,50000.0,4,Banner & Large Format
+P1533,176,1,160000.0,160000.0,3,Banner & Large Format
+P1534,176,1,100000.0,100000.0,1,Banner & Large Format
+P1535,43,4,255000.0,63750.0,7,Banner & Large Format
+P1536,175,1,56000.0,56000.0,1,Banner & Large Format
+P1537,175,1,50000.0,50000.0,1,Banner & Large Format
+P1538,175,1,450000.0,450000.0,1,Cetak Dokumen & Kertas A3
+P1539,174,1,100000.0,100000.0,1,Stiker & Label
+P1540,174,1,115000.0,115000.0,2,Banner & Large Format
+P1541,172,1,1230000.0,1230000.0,2,Cetak Dokumen & Kertas A3
+P1542,174,1,2000.0,2000.0,1,Cetak Dokumen & Kertas A3
+P1544,174,1,185500.0,185500.0,4,Banner & Large Format
+P1545,174,1,200000.0,200000.0,3,Banner & Large Format
+P1547,174,1,80000.0,80000.0,2,Cetak Dokumen & Kertas A3
+P1548,5,7,469000.0,67000.0,8,Cetak Dokumen & Kertas A3
+P1549,174,1,62500.0,62500.0,1,Stiker & Label
+P1550,174,1,25000.0,25000.0,1,Stiker & Label
+P1551,135,3,616000.0,205333.33,8,Banner & Large Format
+P1553,173,1,50000.0,50000.0,1,Stiker & Label
+P1554,82,2,265000.0,132500.0,4,Jasa Desain
+P1555,173,1,5000.0,5000.0,1,Stiker & Label
+P1556,172,1,20000.0,20000.0,1,Banner & Large Format
+P1557,172,1,27000.0,27000.0,1,Cetak Dokumen & Kertas A3
+P1558,172,1,65000.0,65000.0,1,Merchandise & Stempel
+P1559,172,1,15000.0,15000.0,1,Merchandise & Stempel
+P1560,172,1,49000.0,49000.0,2,Banner & Large Format
+P1561,110,3,96000.0,32000.0,3,Banner & Large Format
+P1562,99,2,125000.0,62500.0,3,Banner & Large Format
+P1563,171,1,65000.0,65000.0,1,Merchandise & Stempel
+P1564,170,1,40000.0,40000.0,1,Banner & Large Format
+P1565,170,3,368000.0,122666.67,6,Finishing & Aksesoris
+P1566,170,1,245000.0,245000.0,1,Banner & Large Format
+P1567,170,1,116000.0,116000.0,2,Banner & Large Format
+P1568,170,1,90000.0,90000.0,1,Stiker & Label
+P1569,170,1,845000.0,845000.0,4,Banner & Large Format
+P1570,169,4,213200.0,53300.0,6,Banner & Large Format
+P1571,169,1,2550000.0,2550000.0,1,Banner & Large Format
+P1572,169,1,130000.0,130000.0,3,Banner & Large Format
+P1573,169,1,65000.0,65000.0,1,Stiker & Label
+P1574,169,1,70000.0,70000.0,2,Banner & Large Format
+P1575,168,1,20000.0,20000.0,1,Banner & Large Format
+P1576,168,1,65000.0,65000.0,1,Merchandise & Stempel
+P1577,167,4,455000.0,113750.0,9,Merchandise & Stempel
+P1578,167,1,40000.0,40000.0,1,Banner & Large Format
+P1579,167,1,60000.0,60000.0,1,Banner & Large Format
+P1580,167,1,75000.0,75000.0,1,Banner & Large Format
+P1582,167,1,75000.0,75000.0,1,Banner & Large Format
+P1583,146,2,115000.0,57500.0,4,Banner & Large Format
+P1584,166,1,15000.0,15000.0,1,Stiker & Label
+P1585,163,3,580000.0,193333.33,4,Cetak Dokumen & Kertas A3
+P1586,166,1,45000.0,45000.0,2,Banner & Large Format
+P1587,148,3,390000.0,130000.0,4,Banner & Large Format
+P1588,166,1,1449000.0,1449000.0,1,Merchandise & Stempel
+P1589,166,1,156000.0,156000.0,3,Banner & Large Format
+P1590,120,3,208000.0,69333.33,3,Stiker & Label
+P1591,165,1,55000.0,55000.0,2,Banner & Large Format
+P1592,165,1,85000.0,85000.0,2,Lainnya
+P1593,165,1,30000.0,30000.0,1,Merchandise & Stempel
+P1594,165,1,360000.0,360000.0,1,Banner & Large Format
+P1595,164,1,75000.0,75000.0,1,Merchandise & Stempel
+P1596,106,2,284000.0,142000.0,6,Finishing & Aksesoris
+P1597,158,1,140000.0,140000.0,1,Merchandise & Stempel
+P1598,163,1,100000.0,100000.0,2,Banner & Large Format
+P1601,140,2,35000.0,17500.0,2,Stiker & Label
+P1602,162,1,30000.0,30000.0,1,Banner & Large Format
+P1604,162,1,128000.0,128000.0,1,Banner & Large Format
+P1605,76,5,595000.0,119000.0,8,Banner & Large Format
+P1606,162,1,13000.0,13000.0,1,Stiker & Label
+P1607,161,1,190000.0,190000.0,2,Banner & Large Format
+P1608,116,3,221000.0,73666.67,4,Banner & Large Format
+P1609,105,3,140000.0,46666.67,3,Banner & Large Format
+P1611,42,4,290000.0,72500.0,6,Banner & Large Format
+P1612,160,1,170000.0,170000.0,2,Cetak Dokumen & Kertas A3
+P1613,144,2,272000.0,136000.0,6,Banner & Large Format
+P1614,159,1,110000.0,110000.0,3,Banner & Large Format
+P1615,159,1,1550000.0,1550000.0,2,Lainnya
+P1616,102,2,367000.0,183500.0,5,Merchandise & Stempel
+P1617,159,1,18000.0,18000.0,1,Cetak Dokumen & Kertas A3
+P1618,49,7,702600.0,100371.43,14,Banner & Large Format
+P1619,156,3,172000.0,57333.33,4,Stiker & Label
+P1620,158,1,150000.0,150000.0,1,Banner & Large Format
+P1621,158,1,100000.0,100000.0,2,Banner & Large Format
+P1622,158,1,61000.0,61000.0,2,Jasa Desain
+P1623,158,1,40000.0,40000.0,1,Banner & Large Format
+P1625,158,1,160000.0,160000.0,3,Cetak Dokumen & Kertas A3
+P1626,157,1,15000.0,15000.0,1,Merchandise & Stempel
+P1627,157,1,105000.0,105000.0,2,Banner & Large Format
+P1629,157,1,60000.0,60000.0,1,Banner & Large Format
+P1630,157,1,120000.0,120000.0,1,Stiker & Label
+P1631,149,2,275000.0,137500.0,3,Merchandise & Stempel
+P1633,153,2,52000.0,26000.0,2,Stiker & Label
+P1634,156,1,135000.0,135000.0,1,Cetak Dokumen & Kertas A3
+P1635,155,1,145000.0,145000.0,2,Banner & Large Format
+P1636,155,1,140000.0,140000.0,2,Stiker & Label
+P1637,155,1,60000.0,60000.0,1,Banner & Large Format
+P1638,155,1,195000.0,195000.0,2,Merchandise & Stempel
+P1639,155,1,40000.0,40000.0,1,Banner & Large Format
+P1640,155,1,140000.0,140000.0,2,Banner & Large Format
+P1641,154,1,30000.0,30000.0,1,Stiker & Label
+P1642,154,1,20000.0,20000.0,1,Banner & Large Format
+P1643,154,1,65000.0,65000.0,2,Banner & Large Format
+P1644,154,1,40000.0,40000.0,1,Cetak Dokumen & Kertas A3
+P1645,1,2,267000.0,133500.0,2,Banner & Large Format
+P1646,153,1,48000.0,48000.0,1,Stiker & Label
+P1647,32,9,1317000.0,146333.33,21,Banner & Large Format
+P1648,153,1,72000.0,72000.0,1,Banner & Large Format
+P1649,153,1,40000.0,40000.0,2,Banner & Large Format
+P1650,153,1,53000.0,53000.0,2,Banner & Large Format
+P1651,153,1,120000.0,120000.0,2,Banner & Large Format
+P1652,153,1,175000.0,175000.0,2,Banner & Large Format
+P1653,150,2,69000.0,34500.0,2,Stiker & Label
+P1655,153,1,50000.0,50000.0,1,Banner & Large Format
+P1656,152,1,165000.0,165000.0,1,Cetak Dokumen & Kertas A3
+P1657,152,2,153000.0,76500.0,2,Banner & Large Format
+P1658,152,1,80000.0,80000.0,2,Lainnya
+P1659,151,1,50000.0,50000.0,2,Jasa Desain
+P1660,14,3,185000.0,61666.67,4,Cetak Dokumen & Kertas A3
+P1661,151,1,275000.0,275000.0,2,Cetak Dokumen & Kertas A3
+P1662,151,1,15000.0,15000.0,1,Merchandise & Stempel
+P1663,145,1,1115500.0,1115500.0,5,Banner & Large Format
+P1664,151,1,325000.0,325000.0,2,Banner & Large Format
+P1666,150,1,30000.0,30000.0,1,Stiker & Label
+P1667,149,2,683000.0,341500.0,2,Banner & Large Format
+P1668,150,1,120000.0,120000.0,1,Banner & Large Format
+P1669,150,1,88000.0,88000.0,2,Banner & Large Format
+P1670,140,2,50000.0,25000.0,2,Stiker & Label
+P1671,149,1,412500.0,412500.0,3,Banner & Large Format
+P1672,96,4,365000.0,91250.0,8,Jasa Desain
+P1673,148,2,125000.0,62500.0,3,Banner & Large Format
+P1674,148,1,120000.0,120000.0,1,Banner & Large Format
+P1675,148,1,16000.0,16000.0,1,Cetak Dokumen & Kertas A3
+P1676,147,1,2000.0,2000.0,1,Cetak Dokumen & Kertas A3
+P1677,147,1,30000.0,30000.0,1,Banner & Large Format
+P1678,56,2,160000.0,80000.0,3,Stiker & Label
+P1680,147,1,430000.0,430000.0,1,"Foto, Kanvas & Akrilik"
+P1681,131,1,150000.0,150000.0,2,Banner & Large Format
+P1682,146,1,120000.0,120000.0,1,Banner & Large Format
+P1683,146,1,180000.0,180000.0,1,Banner & Large Format
+P1684,146,1,400000.0,400000.0,2,Banner & Large Format
+P1685,145,1,195000.0,195000.0,1,Stiker & Label
+P1687,144,2,100000.0,50000.0,2,Banner & Large Format
+P1688,145,1,25000.0,25000.0,1,Stiker & Label
+P1689,145,1,85000.0,85000.0,2,Banner & Large Format
+P1690,144,1,60000.0,60000.0,1,Merchandise & Stempel
+P1692,136,2,110000.0,55000.0,3,Cetak Dokumen & Kertas A3
+P1693,142,2,266000.0,133000.0,4,Stiker & Label
+P1694,143,1,615000.0,615000.0,2,Banner & Large Format
+P1695,143,1,65000.0,65000.0,1,Stiker & Label
+P1696,143,1,25000.0,25000.0,1,Stiker & Label
+P1697,142,1,25000.0,25000.0,1,Merchandise & Stempel
+P1698,142,1,63600.0,63600.0,1,Banner & Large Format
+P1699,142,1,20000.0,20000.0,1,Banner & Large Format
+P1700,141,1,60000.0,60000.0,1,Banner & Large Format
+P1701,141,1,690000.0,690000.0,1,Cetak Dokumen & Kertas A3
+P1702,141,1,52000.0,52000.0,1,Stiker & Label
+P1703,141,1,70000.0,70000.0,1,Merchandise & Stempel
+P1704,141,1,105000.0,105000.0,2,Banner & Large Format
+P1705,129,3,1180000.0,393333.33,3,Banner & Large Format
+P1706,140,2,56000.0,28000.0,2,Banner & Large Format
+P1707,138,1,240000.0,240000.0,1,Banner & Large Format
+P1708,138,1,45000.0,45000.0,2,Banner & Large Format
+P1710,125,3,218800.0,72933.33,4,Banner & Large Format
+P1711,106,3,382000.0,127333.33,6,Banner & Large Format
+P1712,137,1,40000.0,40000.0,1,Banner & Large Format
+P1713,28,4,315000.0,78750.0,6,Banner & Large Format
+P1714,131,2,130000.0,65000.0,4,Cetak Dokumen & Kertas A3
+P1715,137,1,180000.0,180000.0,1,Cetak Dokumen & Kertas A3
+P1716,16,15,2252000.0,150133.33,20,Banner & Large Format
+P1717,136,1,25000.0,25000.0,1,Stiker & Label
+P1718,136,1,269620.0,269620.0,1,Stiker & Label
+P1719,136,1,25000.0,25000.0,1,Merchandise & Stempel
+P1720,96,7,195000.0,27857.14,7,Stiker & Label
+P1721,134,1,32000.0,32000.0,1,Banner & Large Format
+P1722,134,1,40000.0,40000.0,1,Banner & Large Format
+P1723,134,1,65000.0,65000.0,2,Banner & Large Format
+P1724,131,2,1265000.0,632500.0,2,Banner & Large Format
+P1725,99,4,495500.0,123875.0,6,Banner & Large Format
+P1726,132,1,245000.0,245000.0,1,Banner & Large Format
+P1728,134,1,90000.0,90000.0,1,Cetak Dokumen & Kertas A3
+P1729,134,2,171000.0,85500.0,2,Banner & Large Format
+P1731,134,1,32000.0,32000.0,1,Banner & Large Format
+P1733,132,2,65000.0,32500.0,3,Banner & Large Format
+P1734,132,1,40000.0,40000.0,1,Banner & Large Format
+P1735,132,1,15000.0,15000.0,1,Stiker & Label
+P1736,132,1,20000.0,20000.0,1,Banner & Large Format
+P1737,131,1,30000.0,30000.0,1,Stiker & Label
+P1738,132,1,150000.0,150000.0,1,Banner & Large Format
+P1739,131,1,35000.0,35000.0,2,Banner & Large Format
+P1740,131,1,132000.0,132000.0,2,Banner & Large Format
+P1741,131,2,145000.0,72500.0,3,Banner & Large Format
+P1742,131,1,40000.0,40000.0,1,Banner & Large Format
+P1743,130,1,58000.0,58000.0,4,Cetak Dokumen & Kertas A3
+P1744,80,2,1477500.0,738750.0,8,Cetak Dokumen & Kertas A3
+P1745,130,1,32000.0,32000.0,1,Banner & Large Format
+P1746,128,1,312000.0,312000.0,2,Banner & Large Format
+P1747,68,5,177800.0,35560.0,6,Banner & Large Format
+P1748,128,3,360000.0,120000.0,3,Banner & Large Format
+P1749,71,2,148000.0,74000.0,4,Banner & Large Format
+P1750,128,1,60000.0,60000.0,1,Banner & Large Format
+P1751,128,1,138700.0,138700.0,2,Banner & Large Format
+P1752,97,2,16000.0,8000.0,2,Cetak Dokumen & Kertas A3
+P1753,128,2,500000.0,250000.0,2,Banner & Large Format
+P1754,128,1,15000.0,15000.0,2,Cetak Dokumen & Kertas A3
+P1755,128,1,50000.0,50000.0,1,Lainnya
+P1756,127,2,145000.0,72500.0,2,Banner & Large Format
+P1757,127,1,240000.0,240000.0,1,Banner & Large Format
+P1758,127,1,90000.0,90000.0,1,Stiker & Label
+P1760,126,1,720000.0,720000.0,1,Merchandise & Stempel
+P1761,79,3,793000.0,264333.33,4,Banner & Large Format
+P1762,125,1,20000.0,20000.0,1,Cetak Dokumen & Kertas A3
+P1763,125,1,40000.0,40000.0,1,"Foto, Kanvas & Akrilik"
+P1764,125,1,45000.0,45000.0,2,Banner & Large Format
+P1765,108,4,153000.0,38250.0,4,Stiker & Label
+P1766,67,4,180000.0,45000.0,4,Banner & Large Format
+P1768,124,1,60000.0,60000.0,1,Banner & Large Format
+P1769,110,3,416000.0,138666.67,8,Cetak Dokumen & Kertas A3
+P1770,120,1,90000.0,90000.0,1,"Foto, Kanvas & Akrilik"
+P1772,122,2,375000.0,187500.0,2,Cetak Dokumen & Kertas A3
+P1774,123,1,5000.0,5000.0,1,"Foto, Kanvas & Akrilik"
+P1775,54,7,280000.0,40000.0,8,Banner & Large Format
+P1776,123,1,65000.0,65000.0,1,Merchandise & Stempel
+P1777,123,1,120000.0,120000.0,1,Cetak Dokumen & Kertas A3
+P1778,86,4,1740000.0,435000.0,8,Cetak Dokumen & Kertas A3
+P1779,123,1,60000.0,60000.0,1,Banner & Large Format
+P1781,122,1,80000.0,80000.0,1,Banner & Large Format
+P1782,105,3,3374000.0,1124666.67,5,Cetak Dokumen & Kertas A3
+P1783,121,1,20000.0,20000.0,1,Banner & Large Format
+P1784,121,1,85000.0,85000.0,1,Cetak Dokumen & Kertas A3
+P1785,121,1,40000.0,40000.0,1,Banner & Large Format
+P1786,120,1,46000.0,46000.0,1,Banner & Large Format
+P1787,120,1,30000.0,30000.0,1,Stiker & Label
+P1788,87,3,216000.0,72000.0,4,Banner & Large Format
+P1789,118,2,85000.0,42500.0,3,Banner & Large Format
+P1790,120,1,75000.0,75000.0,2,Banner & Large Format
+P1791,119,1,65000.0,65000.0,1,Stiker & Label
+P1793,98,2,230000.0,115000.0,2,Banner & Large Format
+P1794,105,2,107500.0,53750.0,4,Stiker & Label
+P1795,119,3,242000.0,80666.67,6,Banner & Large Format
+P1797,89,2,85000.0,42500.0,3,Banner & Large Format
+P1798,118,1,40000.0,40000.0,1,Banner & Large Format
+P1800,77,3,160000.0,53333.33,3,Banner & Large Format
+P1801,118,1,150000.0,150000.0,2,Banner & Large Format
+P1802,117,1,185000.0,185000.0,1,Banner & Large Format
+P1803,117,1,5000.0,5000.0,1,Stiker & Label
+P1804,117,1,95000.0,95000.0,3,Cetak Dokumen & Kertas A3
+P1805,19,4,366400.0,91600.0,7,Banner & Large Format
+P1806,115,2,60000.0,30000.0,2,Cetak Dokumen & Kertas A3
+P1807,111,2,30000.0,15000.0,2,Stiker & Label
+P1808,116,1,100000.0,100000.0,2,Banner & Large Format
+P1809,107,2,335000.0,167500.0,2,Cetak Dokumen & Kertas A3
+P1810,115,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P1811,115,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P1812,115,1,110000.0,110000.0,3,Banner & Large Format
+P1813,115,1,135000.0,135000.0,1,Lainnya
+P1814,115,1,31000.0,31000.0,2,Jasa Desain
+P1815,105,2,125000.0,62500.0,3,Banner & Large Format
+P1816,109,1,25000.0,25000.0,1,Jasa Desain
+P1817,114,1,52000.0,52000.0,1,Stiker & Label
+P1818,114,1,975000.0,975000.0,1,Stiker & Label
+P1819,112,1,60000.0,60000.0,1,Banner & Large Format
+P1820,113,1,20000.0,20000.0,2,Cetak Dokumen & Kertas A3
+P1821,113,1,10000.0,10000.0,1,Stiker & Label
+P1822,113,1,60000.0,60000.0,1,Banner & Large Format
+P1824,113,1,120000.0,120000.0,1,Banner & Large Format
+P1825,113,1,60000.0,60000.0,1,Banner & Large Format
+P1826,107,2,340000.0,170000.0,2,Cetak Dokumen & Kertas A3
+P1827,110,2,115000.0,57500.0,3,Banner & Large Format
+P1828,112,1,240000.0,240000.0,1,Banner & Large Format
+P1829,112,1,130000.0,130000.0,1,Stiker & Label
+P1830,112,1,120000.0,120000.0,1,Banner & Large Format
+P1831,90,3,1326000.0,442000.0,4,Banner & Large Format
+P1832,111,1,90000.0,90000.0,1,Banner & Large Format
+P1833,111,1,40000.0,40000.0,1,Banner & Large Format
+P1834,93,2,112000.0,56000.0,2,Banner & Large Format
+P1835,111,1,90000.0,90000.0,1,Stiker & Label
+P1836,111,1,40000.0,40000.0,1,Banner & Large Format
+P1837,111,1,144000.0,144000.0,1,Banner & Large Format
+P1838,111,1,130000.0,130000.0,2,Banner & Large Format
+P1839,111,1,124000.0,124000.0,5,Banner & Large Format
+P1840,110,2,264000.0,132000.0,3,Banner & Large Format
+P1843,111,1,40000.0,40000.0,2,"Foto, Kanvas & Akrilik"
+P1845,111,1,120000.0,120000.0,1,Banner & Large Format
+P1846,111,1,224000.0,224000.0,2,Banner & Large Format
+P1847,110,1,60000.0,60000.0,1,Banner & Large Format
+P1848,110,1,370000.0,370000.0,2,Banner & Large Format
+P1849,110,1,120000.0,120000.0,3,Banner & Large Format
+P1850,77,3,117000.0,39000.0,4,Stiker & Label
+P1853,77,2,113000.0,56500.0,3,Banner & Large Format
+P1856,108,1,696000.0,696000.0,1,Merchandise & Stempel
+P1857,39,2,210000.0,105000.0,3,Banner & Large Format
+P1858,108,1,395000.0,395000.0,3,Banner & Large Format
+P1859,108,1,40000.0,40000.0,1,Banner & Large Format
+P1860,108,1,28800.0,28800.0,1,Banner & Large Format
+P1861,108,1,10000.0,10000.0,1,Cetak Dokumen & Kertas A3
+P1862,27,3,492000.0,164000.0,5,Banner & Large Format
+P1863,108,1,28000.0,28000.0,1,Banner & Large Format
+P1864,30,3,404000.0,134666.67,3,Banner & Large Format
+P1865,108,1,84000.0,84000.0,1,Banner & Large Format
+P1866,108,1,26000.0,26000.0,1,Stiker & Label
+P1867,107,2,68000.0,34000.0,2,Banner & Large Format
+P1868,96,2,191000.0,95500.0,3,"Foto, Kanvas & Akrilik"
+P1869,66,3,142000.0,47333.33,3,Banner & Large Format
+P1870,107,1,52000.0,52000.0,1,Stiker & Label
+P1871,95,2,160000.0,80000.0,2,Banner & Large Format
+P1873,107,1,58000.0,58000.0,2,Banner & Large Format
+P1874,107,1,40000.0,40000.0,2,Banner & Large Format
+P1875,106,1,600000.0,600000.0,1,Banner & Large Format
+P1876,106,1,40000.0,40000.0,2,Banner & Large Format
+P1877,106,1,110000.0,110000.0,3,Banner & Large Format
+P1878,67,7,1485000.0,212142.86,14,Banner & Large Format
+P1879,106,1,150000.0,150000.0,1,Banner & Large Format
+P1880,106,1,140000.0,140000.0,4,Banner & Large Format
+P1883,89,2,237500.0,118750.0,3,Stiker & Label
+P1885,105,1,20000.0,20000.0,1,Cetak Dokumen & Kertas A3
+P1886,105,1,281000.0,281000.0,4,Banner & Large Format
+P1890,105,1,90000.0,90000.0,1,Stiker & Label
+P1891,96,2,135000.0,67500.0,2,Banner & Large Format
+P1893,105,1,85000.0,85000.0,1,Cetak Dokumen & Kertas A3
+P1894,105,1,62500.0,62500.0,2,Jasa Desain
+P1895,105,1,80000.0,80000.0,1,Banner & Large Format
+P1896,103,1,100000.0,100000.0,1,Merchandise & Stempel
+P1897,105,3,252400.0,84133.33,4,Banner & Large Format
+P1899,104,1,26000.0,26000.0,1,Stiker & Label
+P1900,104,1,15000.0,15000.0,1,Cetak Dokumen & Kertas A3
+P1901,103,1,85000.0,85000.0,2,Banner & Large Format
+P1902,103,1,300000.0,300000.0,3,Merchandise & Stempel
+P1903,3,3,127500.0,42500.0,3,Stiker & Label
+P1904,103,2,162000.0,81000.0,4,Banner & Large Format
+P1905,103,1,90000.0,90000.0,1,Banner & Large Format
+P1906,102,1,62500.0,62500.0,1,Banner & Large Format
+P1907,102,1,75000.0,75000.0,1,Merchandise & Stempel
+P1909,102,1,75000.0,75000.0,1,Banner & Large Format
+P1910,102,1,225000.0,225000.0,2,Banner & Large Format
+P1911,102,1,50000.0,50000.0,1,Stiker & Label
+P1912,100,2,328000.0,164000.0,2,Cetak Dokumen & Kertas A3
+P1914,101,1,23000.0,23000.0,1,Stiker & Label
+P1915,101,1,89000.0,89000.0,3,Banner & Large Format
+P1916,101,1,114500.0,114500.0,2,"Foto, Kanvas & Akrilik"
+P1917,101,1,36000.0,36000.0,1,Stiker & Label
+P1918,60,2,280000.0,140000.0,2,Banner & Large Format
+P1920,23,3,86000.0,28666.67,4,Stiker & Label
+P1921,100,1,25000.0,25000.0,1,Banner & Large Format
+P1922,100,1,335000.0,335000.0,1,Cetak Dokumen & Kertas A3
+P1923,100,1,545000.0,545000.0,2,Jasa Desain
+P1924,100,1,90000.0,90000.0,1,"Foto, Kanvas & Akrilik"
+P1925,100,1,80000.0,80000.0,1,Banner & Large Format
+P1926,99,1,241000.0,241000.0,2,Jasa Desain
+P1928,70,3,90000.0,30000.0,3,Merchandise & Stempel
+P1929,99,1,120000.0,120000.0,1,Banner & Large Format
+P1930,95,1,125000.0,125000.0,1,Cetak Dokumen & Kertas A3
+P1931,44,2,165000.0,82500.0,4,Banner & Large Format
+P1934,99,4,217800.0,54450.0,4,Stiker & Label
+P1935,99,1,45000.0,45000.0,2,Banner & Large Format
+P1936,16,2,225000.0,112500.0,3,Banner & Large Format
+P1938,98,1,140000.0,140000.0,1,Merchandise & Stempel
+P1939,98,2,60000.0,30000.0,3,Banner & Large Format
+P1942,98,1,192000.0,192000.0,1,Banner & Large Format
+P1943,98,1,20000.0,20000.0,1,Banner & Large Format
+P1944,98,1,65000.0,65000.0,1,Stiker & Label
+P1946,98,1,130000.0,130000.0,2,Banner & Large Format
+P1947,97,1,57500.0,57500.0,1,Stiker & Label
+P1948,97,1,350000.0,350000.0,1,Merchandise & Stempel
+P1949,96,1,180000.0,180000.0,1,Banner & Large Format
+P1951,19,3,315000.0,105000.0,3,Banner & Large Format
+P1953,96,1,35000.0,35000.0,1,Banner & Large Format
+P1954,84,1,15000.0,15000.0,1,Merchandise & Stempel
+P1955,54,6,1315300.0,219216.67,9,Banner & Large Format
+P1957,95,1,5000.0,5000.0,1,Merchandise & Stempel
+P1960,95,1,12000.0,12000.0,1,Cetak Dokumen & Kertas A3
+P1961,95,1,40000.0,40000.0,1,Stiker & Label
+P1962,95,1,155000.0,155000.0,2,Banner & Large Format
+P1963,95,1,80000.0,80000.0,1,Banner & Large Format
+P1965,94,2,160000.0,80000.0,2,Banner & Large Format
+P1966,94,1,80000.0,80000.0,1,Banner & Large Format
+P1967,94,4,508500.0,127125.0,8,Banner & Large Format
+P1968,30,2,640000.0,320000.0,4,Cetak Dokumen & Kertas A3
+P1969,17,7,1561000.0,223000.0,8,Banner & Large Format
+P1971,93,1,24000.0,24000.0,1,Cetak Dokumen & Kertas A3
+P1972,93,1,151000.0,151000.0,2,Banner & Large Format
+P1973,93,1,50000.0,50000.0,1,Stiker & Label
+P1974,93,1,40000.0,40000.0,1,Banner & Large Format
+P1975,92,1,10000.0,10000.0,1,Stiker & Label
+P1976,92,1,120800.0,120800.0,1,Banner & Large Format
+P1977,92,1,80000.0,80000.0,1,Banner & Large Format
+P1978,92,1,45000.0,45000.0,1,Merchandise & Stempel
+P1979,92,1,108000.0,108000.0,2,Finishing & Aksesoris
+P1980,92,1,26000.0,26000.0,1,Stiker & Label
+P1981,92,1,80000.0,80000.0,1,Banner & Large Format
+P1982,92,2,40000.0,20000.0,2,Banner & Large Format
+P1983,92,1,155000.0,155000.0,3,Banner & Large Format
+P1984,92,1,10000.0,10000.0,1,Stiker & Label
+P1986,63,1,80000.0,80000.0,1,Banner & Large Format
+P1987,91,1,150000.0,150000.0,1,Banner & Large Format
+P1990,64,2,322800.0,161400.0,2,Banner & Large Format
+P1991,90,1,252000.0,252000.0,1,Banner & Large Format
+P1997,88,1,35000.0,35000.0,2,Banner & Large Format
+P1999,88,1,10000.0,10000.0,1,Stiker & Label
+P2000,87,2,240000.0,120000.0,2,Banner & Large Format
+P2002,87,2,70000.0,35000.0,2,Banner & Large Format
+P2003,88,1,20000.0,20000.0,1,Stiker & Label
+P2004,9,5,1020000.0,204000.0,6,Banner & Large Format
+P2005,88,1,55000.0,55000.0,1,Banner & Large Format
+P2006,88,1,50400.0,50400.0,2,Banner & Large Format
+P2007,16,2,112000.0,56000.0,3,Banner & Large Format
+P2009,87,1,60000.0,60000.0,1,Cetak Dokumen & Kertas A3
+P2011,87,1,20000.0,20000.0,1,Banner & Large Format
+P2012,87,1,121000.0,121000.0,2,Banner & Large Format
+P2013,87,1,13000.0,13000.0,1,Stiker & Label
+P2015,85,2,128000.0,64000.0,2,Banner & Large Format
+P2016,87,1,10000.0,10000.0,1,Stiker & Label
+P2017,86,1,105000.0,105000.0,2,Banner & Large Format
+P2018,86,1,130000.0,130000.0,1,Merchandise & Stempel
+P2019,78,2,192000.0,96000.0,2,Banner & Large Format
+P2020,86,1,20000.0,20000.0,1,Cetak Dokumen & Kertas A3
+P2022,23,4,141000.0,35250.0,4,Cetak Dokumen & Kertas A3
+P2023,67,2,30000.0,15000.0,2,Stiker & Label
+P2025,86,1,60000.0,60000.0,2,Banner & Large Format
+P2026,86,1,120000.0,120000.0,1,Banner & Large Format
+P2028,86,1,26500.0,26500.0,2,Finishing & Aksesoris
+P2030,85,1,39000.0,39000.0,1,Banner & Large Format
+P2031,42,3,103200.0,34400.0,4,Banner & Large Format
+P2032,59,3,260000.0,86666.67,5,Banner & Large Format
+P2033,63,1,85000.0,85000.0,2,Banner & Large Format
+P2034,85,1,45000.0,45000.0,2,Banner & Large Format
+P2035,85,1,50000.0,50000.0,1,Banner & Large Format
+P2036,85,1,266000.0,266000.0,1,Banner & Large Format
+P2038,84,1,245000.0,245000.0,2,Banner & Large Format
+P2039,84,1,126000.0,126000.0,1,Banner & Large Format
+P2040,59,5,615000.0,123000.0,6,Banner & Large Format
+P2041,84,1,20000.0,20000.0,2,"Foto, Kanvas & Akrilik"
+P2043,68,4,222000.0,55500.0,5,Banner & Large Format
+P2044,83,1,174000.0,174000.0,1,Banner & Large Format
+P2045,83,1,40000.0,40000.0,1,Banner & Large Format
+P2046,83,2,87200.0,43600.0,2,Banner & Large Format
+P2047,83,1,176000.0,176000.0,1,Banner & Large Format
+P2048,50,3,35000.0,11666.67,5,"Foto, Kanvas & Akrilik"
+P2049,82,1,50000.0,50000.0,1,"Foto, Kanvas & Akrilik"
+P2051,82,1,30000.0,30000.0,1,Cetak Dokumen & Kertas A3
+P2052,82,1,140000.0,140000.0,1,Banner & Large Format
+P2053,82,2,320000.0,160000.0,2,Banner & Large Format
+P2054,81,1,30000.0,30000.0,1,Stiker & Label
+P2055,81,1,20000.0,20000.0,1,Banner & Large Format
+P2057,4,6,376000.0,62666.67,7,Banner & Large Format
+P2058,81,1,40000.0,40000.0,1,Banner & Large Format
+P2059,46,3,477000.0,159000.0,4,Banner & Large Format
+P2060,80,2,30000.0,15000.0,2,Cetak Dokumen & Kertas A3
+P2061,29,5,539000.0,107800.0,5,Banner & Large Format
+P2062,26,4,923750.0,230937.5,5,Banner & Large Format
+P2063,81,2,102000.0,51000.0,3,Cetak Dokumen & Kertas A3
+P2066,80,1,455000.0,455000.0,2,Jasa Desain
+P2067,80,1,52000.0,52000.0,1,Banner & Large Format
+P2068,23,6,530000.0,88333.33,6,Banner & Large Format
+P2069,80,1,85000.0,85000.0,2,Banner & Large Format
+P2070,80,1,160000.0,160000.0,1,Banner & Large Format
+P2071,80,1,10000.0,10000.0,1,Stiker & Label
+P2072,80,1,64000.0,64000.0,2,Banner & Large Format
+P2073,37,2,145000.0,72500.0,2,Banner & Large Format
+P2074,80,1,40000.0,40000.0,1,Banner & Large Format
+P2075,80,1,40000.0,40000.0,1,Banner & Large Format
+P2076,80,3,80000.0,26666.67,3,Banner & Large Format
+P2077,22,5,1262000.0,252400.0,8,Banner & Large Format
+P2078,80,1,15000.0,15000.0,1,Cetak Dokumen & Kertas A3
+P2079,80,1,465000.0,465000.0,3,Banner & Large Format
+P2080,79,1,300000.0,300000.0,1,Merchandise & Stempel
+P2081,30,2,145000.0,72500.0,3,Banner & Large Format
+P2082,79,4,470000.0,117500.0,4,Banner & Large Format
+P2083,75,3,137500.0,45833.33,4,Stiker & Label
+P2084,77,2,374200.0,187100.0,2,Banner & Large Format
+P2085,79,2,336000.0,168000.0,2,Banner & Large Format
+P2086,79,1,73000.0,73000.0,2,Banner & Large Format
+P2087,15,2,60000.0,30000.0,2,Cetak Dokumen & Kertas A3
+P2088,78,1,15000.0,15000.0,1,Merchandise & Stempel
+P2089,78,1,40000.0,40000.0,1,Banner & Large Format
+P2090,78,1,350000.0,350000.0,1,Banner & Large Format
+P2091,78,1,300000.0,300000.0,1,Merchandise & Stempel
+P2092,78,1,45000.0,45000.0,1,Merchandise & Stempel
+P2093,78,2,108000.0,54000.0,2,Banner & Large Format
+P2094,78,2,440000.0,220000.0,2,Banner & Large Format
+P2095,78,1,20000.0,20000.0,1,Banner & Large Format
+P2096,78,1,180000.0,180000.0,2,Banner & Large Format
+P2097,78,7,871800.0,124542.86,11,Banner & Large Format
+P2100,77,1,120000.0,120000.0,1,Banner & Large Format
+P2101,77,1,45000.0,45000.0,1,Cetak Dokumen & Kertas A3
+P2103,77,1,60000.0,60000.0,1,Cetak Dokumen & Kertas A3
+P2105,77,1,60000.0,60000.0,1,Banner & Large Format
+P2107,77,1,175000.0,175000.0,2,Banner & Large Format
+P2108,77,1,90000.0,90000.0,1,Banner & Large Format
+P2110,30,2,80000.0,40000.0,2,Banner & Large Format
+P2111,72,2,260000.0,130000.0,4,Banner & Large Format
+P2112,75,1,40000.0,40000.0,1,Banner & Large Format
+P2113,75,1,120000.0,120000.0,1,Merchandise & Stempel
+P2114,43,2,56000.0,28000.0,2,Banner & Large Format
+P2115,75,1,10000.0,10000.0,1,Stiker & Label
+P2116,11,4,264000.0,66000.0,6,Banner & Large Format
+P2117,75,1,48000.0,48000.0,1,Banner & Large Format
+P2118,75,1,360000.0,360000.0,1,Banner & Large Format
+P2119,75,1,13000.0,13000.0,1,Stiker & Label
+P2120,75,1,80000.0,80000.0,1,Banner & Large Format
+P2121,38,2,280000.0,140000.0,2,Banner & Large Format
+P2123,74,1,60000.0,60000.0,1,Banner & Large Format
+P2124,19,3,323000.0,107666.67,5,Banner & Large Format
+P2125,74,1,40000.0,40000.0,1,Banner & Large Format
+P2126,74,1,350000.0,350000.0,2,Cetak Dokumen & Kertas A3
+P2127,74,1,150000.0,150000.0,2,Jasa Desain
+P2128,74,1,130000.0,130000.0,3,Banner & Large Format
+P2129,74,1,40000.0,40000.0,1,Banner & Large Format
+P2130,71,2,962500.0,481250.0,3,Banner & Large Format
+P2131,73,1,150000.0,150000.0,1,Banner & Large Format
+P2132,73,1,30000.0,30000.0,1,Banner & Large Format
+P2133,73,1,125000.0,125000.0,2,Cetak Dokumen & Kertas A3
+P2135,73,1,30000.0,30000.0,1,Cetak Dokumen & Kertas A3
+P2136,73,1,40000.0,40000.0,1,Banner & Large Format
+P2137,59,2,220000.0,110000.0,3,Banner & Large Format
+P2138,17,3,706900.0,235633.33,7,Banner & Large Format
+P2139,72,1,90000.0,90000.0,1,Cetak Dokumen & Kertas A3
+P2141,71,1,70000.0,70000.0,1,Merchandise & Stempel
+P2142,71,6,1482500.0,247083.33,16,Banner & Large Format
+P2143,71,1,160000.0,160000.0,1,Banner & Large Format
+P2144,71,1,70000.0,70000.0,1,Banner & Large Format
+P2145,71,2,477000.0,238500.0,3,Banner & Large Format
+P2146,71,1,120000.0,120000.0,1,Banner & Large Format
+P2147,71,3,84000.0,28000.0,4,Banner & Large Format
+P2148,70,3,210000.0,70000.0,8,Merchandise & Stempel
+P2149,71,1,60000.0,60000.0,2,Banner & Large Format
+P2150,71,1,90000.0,90000.0,1,Banner & Large Format
+P2151,70,1,120000.0,120000.0,1,Banner & Large Format
+P2152,70,1,87500.0,87500.0,1,Banner & Large Format
+P2153,70,1,158000.0,158000.0,2,Stiker & Label
+P2154,70,1,60000.0,60000.0,1,Banner & Large Format
+P2155,70,1,45000.0,45000.0,2,Banner & Large Format
+P2156,70,1,30000.0,30000.0,1,Merchandise & Stempel
+P2157,60,3,575000.0,191666.67,6,Banner & Large Format
+P2158,70,1,101000.0,101000.0,2,Banner & Large Format
+P2159,69,1,100000.0,100000.0,1,Banner & Large Format
+P2160,68,1,525000.0,525000.0,1,Banner & Large Format
+P2161,68,1,20000.0,20000.0,1,Stiker & Label
+P2162,68,2,162500.0,81250.0,3,Banner & Large Format
+P2164,68,1,240000.0,240000.0,1,Banner & Large Format
+P2165,10,7,307000.0,43857.14,12,Jasa Desain
+P2167,68,1,110000.0,110000.0,2,Banner & Large Format
+P2168,68,3,192000.0,64000.0,3,Banner & Large Format
+P2169,67,1,150000.0,150000.0,1,Stiker & Label
+P2170,67,2,140000.0,70000.0,2,Banner & Large Format
+P2171,66,5,174000.0,34800.0,5,Stiker & Label
+P2172,66,1,80000.0,80000.0,1,Banner & Large Format
+P2173,59,2,120000.0,60000.0,2,Banner & Large Format
+P2174,38,2,290000.0,145000.0,2,Banner & Large Format
+P2176,65,1,40000.0,40000.0,1,Stiker & Label
+P2177,65,1,60000.0,60000.0,1,Merchandise & Stempel
+P2178,65,2,270000.0,135000.0,3,Banner & Large Format
+P2179,64,2,136000.0,68000.0,2,Banner & Large Format
+P2180,3,12,978000.0,81500.0,18,Cetak Dokumen & Kertas A3
+P2181,64,1,70000.0,70000.0,1,Banner & Large Format
+P2182,64,1,240000.0,240000.0,1,Banner & Large Format
+P2183,50,2,175000.0,87500.0,3,Banner & Large Format
+P2184,37,2,432000.0,216000.0,3,Banner & Large Format
+P2185,64,1,105000.0,105000.0,2,Banner & Large Format
+P2186,63,1,40000.0,40000.0,1,Banner & Large Format
+P2187,54,6,400000.0,66666.67,6,Banner & Large Format
+P2188,63,1,80000.0,80000.0,1,Banner & Large Format
+P2189,63,1,18000.0,18000.0,1,Cetak Dokumen & Kertas A3
+P2190,2,4,167000.0,41750.0,5,Banner & Large Format
+P2191,63,1,80000.0,80000.0,1,Banner & Large Format
+P2192,13,3,225000.0,75000.0,6,Banner & Large Format
+P2193,63,1,35000.0,35000.0,2,Jasa Desain
+P2194,63,7,1321000.0,188714.29,9,Banner & Large Format
+P2195,19,2,540000.0,270000.0,4,Banner & Large Format
+P2196,62,1,100000.0,100000.0,1,Banner & Large Format
+P2197,61,2,64000.0,32000.0,2,Banner & Large Format
+P2199,3,11,3820400.0,347309.09,12,Banner & Large Format
+P2200,43,2,157000.0,78500.0,4,Banner & Large Format
+P2201,61,1,385000.0,385000.0,2,Banner & Large Format
+P2202,43,3,400000.0,133333.33,6,Banner & Large Format
+P2203,36,2,120000.0,60000.0,2,Banner & Large Format
+P2204,60,1,45000.0,45000.0,2,Banner & Large Format
+P2205,18,4,247000.0,61750.0,4,Merchandise & Stempel
+P2206,59,1,200000.0,200000.0,2,Banner & Large Format
+P2207,59,1,40000.0,40000.0,1,Banner & Large Format
+P2208,5,2,100000.0,50000.0,2,Banner & Large Format
+P2209,59,3,162000.0,54000.0,5,Banner & Large Format
+P2210,58,1,65000.0,65000.0,2,Banner & Large Format
+P2211,58,1,843000.0,843000.0,4,Banner & Large Format
+P2212,58,1,97500.0,97500.0,1,Stiker & Label
+P2213,54,2,59000.0,29500.0,2,Banner & Large Format
+P2214,58,1,55000.0,55000.0,2,Banner & Large Format
+P2215,10,1,6000.0,6000.0,1,Cetak Dokumen & Kertas A3
+P2216,58,1,65000.0,65000.0,1,Stiker & Label
+P2217,58,1,40000.0,40000.0,1,Banner & Large Format
+P2219,57,1,250000.0,250000.0,2,Banner & Large Format
+P2220,57,1,240000.0,240000.0,1,Banner & Large Format
+P2221,57,1,65000.0,65000.0,1,Stiker & Label
+P2222,53,1,304000.0,304000.0,4,Cetak Dokumen & Kertas A3
+P2223,56,1,48000.0,48000.0,1,Banner & Large Format
+P2224,56,1,60000.0,60000.0,1,Banner & Large Format
+P2225,27,2,679000.0,339500.0,3,Stiker & Label
+P2226,54,1,105200.0,105200.0,2,Banner & Large Format
+P2227,54,1,440000.0,440000.0,1,Cetak Dokumen & Kertas A3
+P2228,6,2,384000.0,192000.0,4,Stiker & Label
+P2231,54,1,140000.0,140000.0,2,Cetak Dokumen & Kertas A3
+P2233,53,1,30000.0,30000.0,2,Cetak Dokumen & Kertas A3
+P2234,52,1,240000.0,240000.0,1,Banner & Large Format
+P2235,14,5,3061030.0,612206.0,7,Cetak Dokumen & Kertas A3
+P2236,51,2,320000.0,160000.0,2,Banner & Large Format
+P2237,51,1,75000.0,75000.0,2,Banner & Large Format
+P2239,49,2,281000.0,140500.0,5,Finishing & Aksesoris
+P2240,51,1,132000.0,132000.0,3,Banner & Large Format
+P2241,51,1,20000.0,20000.0,1,Banner & Large Format
+P2242,51,1,65000.0,65000.0,1,Cetak Dokumen & Kertas A3
+P2243,50,1,60000.0,60000.0,1,Banner & Large Format
+P2244,50,1,70000.0,70000.0,2,Banner & Large Format
+P2245,50,1,73000.0,73000.0,2,Banner & Large Format
+P2246,50,1,55000.0,55000.0,1,Cetak Dokumen & Kertas A3
+P2247,50,1,335000.0,335000.0,2,Cetak Dokumen & Kertas A3
+P2248,50,1,55000.0,55000.0,1,Cetak Dokumen & Kertas A3
+P2249,50,1,55000.0,55000.0,1,Cetak Dokumen & Kertas A3
+P2250,47,2,120000.0,60000.0,4,Cetak Dokumen & Kertas A3
+P2251,50,1,55000.0,55000.0,1,Cetak Dokumen & Kertas A3
+P2253,49,1,240000.0,240000.0,1,Banner & Large Format
+P2254,49,1,62000.0,62000.0,1,Merchandise & Stempel
+P2255,49,1,55000.0,55000.0,1,Cetak Dokumen & Kertas A3
+P2256,49,1,195000.0,195000.0,1,Cetak Dokumen & Kertas A3
+P2257,49,5,285000.0,57000.0,5,Banner & Large Format
+P2258,49,1,65000.0,65000.0,2,Cetak Dokumen & Kertas A3
+P2259,49,1,6815000.0,6815000.0,1,Banner & Large Format
+P2260,49,1,96000.0,96000.0,1,Banner & Large Format
+P2261,48,1,20000.0,20000.0,1,Stiker & Label
+P2262,47,1,100000.0,100000.0,2,Banner & Large Format
+P2263,47,1,160000.0,160000.0,1,Banner & Large Format
+P2264,36,2,195000.0,97500.0,2,Stiker & Label
+P2265,46,1,55000.0,55000.0,1,Cetak Dokumen & Kertas A3
+P2266,30,3,476000.0,158666.67,5,Stiker & Label
+P2267,46,1,60000.0,60000.0,1,Banner & Large Format
+P2268,29,2,60000.0,30000.0,2,Cetak Dokumen & Kertas A3
+P2269,46,1,57000.0,57000.0,2,Banner & Large Format
+P2270,2,2,250000.0,125000.0,2,Banner & Large Format
+P2271,30,2,155000.0,77500.0,3,Banner & Large Format
+P2272,45,1,55000.0,55000.0,1,Cetak Dokumen & Kertas A3
+P2273,44,3,246000.0,82000.0,5,Merchandise & Stempel
+P2274,45,1,90000.0,90000.0,1,Banner & Large Format
+P2275,45,1,90000.0,90000.0,1,Banner & Large Format
+P2277,40,1,872500.0,872500.0,6,"Foto, Kanvas & Akrilik"
+P2279,43,1,40000.0,40000.0,1,Banner & Large Format
+P2280,5,4,205000.0,51250.0,4,Stiker & Label
+P2281,43,1,80000.0,80000.0,1,Banner & Large Format
+P2282,42,1,65000.0,65000.0,1,Stiker & Label
+P2284,42,1,65000.0,65000.0,1,Stiker & Label
+P2285,29,3,544750.0,181583.33,8,Banner & Large Format
+P2286,41,1,60000.0,60000.0,1,Banner & Large Format
+P2287,11,4,183000.0,45750.0,5,Banner & Large Format
+P2288,41,1,35000.0,35000.0,3,Merchandise & Stempel
+P2289,41,1,180000.0,180000.0,3,Finishing & Aksesoris
+P2290,40,1,15000.0,15000.0,1,Merchandise & Stempel
+P2291,21,3,135000.0,45000.0,3,Banner & Large Format
+P2292,40,1,85000.0,85000.0,2,Banner & Large Format
+P2293,25,2,145000.0,72500.0,3,Banner & Large Format
+P2294,39,1,260000.0,260000.0,2,Banner & Large Format
+P2295,22,3,402600.0,134200.0,6,Banner & Large Format
+P2297,38,1,100000.0,100000.0,1,Stiker & Label
+P2299,37,2,280000.0,140000.0,2,Banner & Large Format
+P2300,37,1,130000.0,130000.0,2,Banner & Large Format
+P2301,37,3,604000.0,201333.33,4,Banner & Large Format
+P2302,37,2,106000.0,53000.0,2,Banner & Large Format
+P2303,36,2,368000.0,184000.0,3,Banner & Large Format
+P2304,36,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2305,36,1,120000.0,120000.0,1,Banner & Large Format
+P2306,36,1,80000.0,80000.0,1,Banner & Large Format
+P2307,35,1,13000.0,13000.0,1,Stiker & Label
+P2308,35,1,115000.0,115000.0,2,Cetak Dokumen & Kertas A3
+P2309,35,1,20000.0,20000.0,1,Merchandise & Stempel
+P2310,8,2,216000.0,108000.0,3,Banner & Large Format
+P2311,30,1,20000.0,20000.0,1,Stiker & Label
+P2312,33,2,110000.0,55000.0,4,Banner & Large Format
+P2313,30,1,13000.0,13000.0,1,Stiker & Label
+P2314,7,2,65000.0,32500.0,2,Stiker & Label
+P2315,33,2,105000.0,52500.0,2,Banner & Large Format
+P2316,29,2,140000.0,70000.0,2,Banner & Large Format
+P2317,25,2,60000.0,30000.0,2,Cetak Dokumen & Kertas A3
+P2318,32,1,75000.0,75000.0,2,Banner & Large Format
+P2319,31,1,101000.0,101000.0,2,Banner & Large Format
+P2320,31,1,13000.0,13000.0,1,Stiker & Label
+P2321,31,1,13000.0,13000.0,1,Stiker & Label
+P2322,31,1,35000.0,35000.0,2,Banner & Large Format
+P2323,29,1,30000.0,30000.0,1,Cetak Dokumen & Kertas A3
+P2324,30,1,40000.0,40000.0,1,Banner & Large Format
+P2325,30,1,90000.0,90000.0,1,Banner & Large Format
+P2326,30,1,50000.0,50000.0,1,Banner & Large Format
+P2327,30,1,125000.0,125000.0,2,Banner & Large Format
+P2328,30,1,373400.0,373400.0,4,Stiker & Label
+P2329,29,3,120000.0,40000.0,5,Banner & Large Format
+P2330,29,1,81000.0,81000.0,1,Stiker & Label
+P2331,28,1,36000.0,36000.0,1,Banner & Large Format
+P2334,28,3,152000.0,50666.67,4,Stiker & Label
+P2335,27,1,10000.0,10000.0,1,Cetak Dokumen & Kertas A3
+P2336,25,2,39000.0,19500.0,2,Stiker & Label
+P2337,27,1,13000.0,13000.0,1,Stiker & Label
+P2338,27,1,140000.0,140000.0,2,"Foto, Kanvas & Akrilik"
+P2339,27,1,20000.0,20000.0,1,Cetak Dokumen & Kertas A3
+P2340,27,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2341,27,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2342,27,1,60000.0,60000.0,1,Banner & Large Format
+P2343,27,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2344,27,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2345,27,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2346,26,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2347,26,2,230000.0,115000.0,3,Merchandise & Stempel
+P2349,25,2,486000.0,243000.0,2,Stiker & Label
+P2350,26,8,504800.0,63100.0,15,Banner & Large Format
+P2351,25,1,13000.0,13000.0,1,Stiker & Label
+P2352,25,1,13000.0,13000.0,1,Stiker & Label
+P2353,25,1,70000.0,70000.0,1,Merchandise & Stempel
+P2354,15,2,329000.0,164500.0,4,Banner & Large Format
+P2355,25,1,26000.0,26000.0,1,Stiker & Label
+P2356,25,1,190000.0,190000.0,3,Banner & Large Format
+P2357,24,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2358,24,1,40000.0,40000.0,1,Banner & Large Format
+P2359,24,1,40000.0,40000.0,1,Banner & Large Format
+P2360,24,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2361,24,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2362,24,1,5000.0,5000.0,1,Merchandise & Stempel
+P2363,24,1,10000.0,10000.0,1,Merchandise & Stempel
+P2364,24,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2365,24,1,450000.0,450000.0,1,Stiker & Label
+P2366,23,2,210000.0,105000.0,2,Banner & Large Format
+P2368,23,1,6000.0,6000.0,1,Cetak Dokumen & Kertas A3
+P2369,23,1,90000.0,90000.0,1,Banner & Large Format
+P2370,23,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2371,23,1,95000.0,95000.0,2,Banner & Large Format
+P2372,23,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2373,23,1,10000.0,10000.0,1,Cetak Dokumen & Kertas A3
+P2374,23,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2375,23,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2376,22,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2377,22,1,105000.0,105000.0,2,Cetak Dokumen & Kertas A3
+P2378,22,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2379,21,2,161000.0,80500.0,3,Banner & Large Format
+P2380,22,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2381,22,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2382,22,1,480000.0,480000.0,1,Banner & Large Format
+P2383,21,1,15000.0,15000.0,1,Merchandise & Stempel
+P2384,21,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2385,21,1,59000.0,59000.0,1,Banner & Large Format
+P2386,21,2,105000.0,52500.0,3,Banner & Large Format
+P2387,21,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2388,21,1,92000.0,92000.0,2,Banner & Large Format
+P2389,21,1,20000.0,20000.0,1,Banner & Large Format
+P2390,21,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2391,21,1,65000.0,65000.0,2,Banner & Large Format
+P2392,21,1,75000.0,75000.0,2,Banner & Large Format
+P2393,16,2,187000.0,93500.0,4,Banner & Large Format
+P2394,21,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2395,16,3,283000.0,94333.33,4,Banner & Large Format
+P2397,20,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2398,19,1,100000.0,100000.0,1,Cetak Dokumen & Kertas A3
+P2400,19,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2401,19,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2402,19,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2403,19,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2404,19,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2405,19,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2406,19,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2407,19,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2408,19,1,40000.0,40000.0,1,Stiker & Label
+P2409,19,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2410,19,1,100000.0,100000.0,1,Cetak Dokumen & Kertas A3
+P2411,19,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2413,18,1,62000.0,62000.0,1,Merchandise & Stempel
+P2414,18,2,92000.0,46000.0,2,Banner & Large Format
+P2415,17,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2416,17,1,300000.0,300000.0,1,Banner & Large Format
+P2417,17,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2418,17,1,20000.0,20000.0,1,Banner & Large Format
+P2419,3,3,109000.0,36333.33,3,Merchandise & Stempel
+P2421,17,4,590000.0,147500.0,4,Banner & Large Format
+P2422,17,1,135000.0,135000.0,1,Cetak Dokumen & Kertas A3
+P2423,16,1,40000.0,40000.0,2,Jasa Desain
+P2424,16,1,100000.0,100000.0,1,Banner & Large Format
+P2425,16,2,121000.0,60500.0,2,Banner & Large Format
+P2426,15,1,60000.0,60000.0,1,Banner & Large Format
+P2427,15,1,48000.0,48000.0,1,Banner & Large Format
+P2428,15,1,80000.0,80000.0,1,Banner & Large Format
+P2429,15,2,40000.0,20000.0,2,Banner & Large Format
+P2430,14,2,338800.0,169400.0,3,Banner & Large Format
+P2431,14,1,25000.0,25000.0,1,Stiker & Label
+P2433,3,3,223250.0,74416.67,3,Stiker & Label
+P2434,13,2,290000.0,145000.0,2,Banner & Large Format
+P2435,13,1,57000.0,57000.0,2,Banner & Large Format
+P2436,13,1,150000.0,150000.0,2,Banner & Large Format
+P2437,13,1,104000.0,104000.0,2,Banner & Large Format
+P2438,12,2,50000.0,25000.0,2,Banner & Large Format
+P2439,12,1,30000.0,30000.0,1,Banner & Large Format
+P2440,12,1,310000.0,310000.0,1,Banner & Large Format
+P2441,11,2,566000.0,283000.0,2,Stiker & Label
+P2442,8,2,156000.0,78000.0,2,Stiker & Label
+P2443,11,1,160000.0,160000.0,1,Banner & Large Format
+P2444,11,1,130000.0,130000.0,1,Banner & Large Format
+P2445,10,1,240000.0,240000.0,1,Banner & Large Format
+P2446,9,2,245000.0,122500.0,3,Banner & Large Format
+P2447,10,1,30000.0,30000.0,2,Banner & Large Format
+P2448,10,1,850000.0,850000.0,1,Cetak Dokumen & Kertas A3
+P2449,10,1,144000.0,144000.0,1,Banner & Large Format
+P2450,10,1,90000.0,90000.0,1,Cetak Dokumen & Kertas A3
+P2451,9,1,85000.0,85000.0,2,Banner & Large Format
+P2452,9,1,20000.0,20000.0,1,Banner & Large Format
+P2453,9,1,8000.0,8000.0,1,Cetak Dokumen & Kertas A3
+P2454,9,1,13000.0,13000.0,1,Stiker & Label
+P2455,8,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2456,8,1,130000.0,130000.0,2,Banner & Large Format
+P2457,8,1,190000.0,190000.0,1,Stiker & Label
+P2459,8,1,25000.0,25000.0,1,Stiker & Label
+P2460,8,1,90000.0,90000.0,1,Stiker & Label
+P2461,2,3,230000.0,76666.67,3,Banner & Large Format
+P2462,3,2,156000.0,78000.0,2,Stiker & Label
+P2463,7,1,580000.0,580000.0,3,Merchandise & Stempel
+P2464,7,1,63000.0,63000.0,1,Banner & Large Format
+P2465,7,1,63000.0,63000.0,1,Banner & Large Format
+P2466,5,2,208000.0,104000.0,4,Banner & Large Format
+P2467,2,2,939000.0,469500.0,3,Stiker & Label
+P2468,6,2,20000.0,10000.0,2,Cetak Dokumen & Kertas A3
+P2470,5,1,50000.0,50000.0,1,Cetak Dokumen & Kertas A3
+P2471,5,1,277500.0,277500.0,1,Banner & Large Format
+P2472,5,1,95000.0,95000.0,2,Banner & Large Format
+P2473,4,2,225000.0,112500.0,3,Cetak Dokumen & Kertas A3
+P2474,4,1,20000.0,20000.0,1,Banner & Large Format
+P2475,3,1,35000.0,35000.0,1,Banner & Large Format
+P2476,3,1,40000.0,40000.0,2,Jasa Desain
+P2477,3,1,75000.0,75000.0,1,Stiker & Label
+P2478,3,1,120000.0,120000.0,1,Banner & Large Format
+P2479,1,1,475000.0,475000.0,1,Cetak Dokumen & Kertas A3
+P2480,3,1,65000.0,65000.0,2,Banner & Large Format
+P2481,2,2,60000.0,30000.0,2,Banner & Large Format
+P2482,2,1,10000.0,10000.0,1,Cetak Dokumen & Kertas A3
+P2483,2,1,1050000.0,1050000.0,1,Banner & Large Format
+P2484,1,1,78000.0,78000.0,1,Banner & Large Format
+P2485,1,1,20000.0,20000.0,1,Stiker & Label
+P2486,1,1,15000.0,15000.0,1,"Foto, Kanvas & Akrilik"
+T-R,153,2,595000.0,297500.0,2,Merchandise & Stempel
+TR,59,2,1753000.0,876500.0,4,Merchandise & Stempel
