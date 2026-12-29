@@ -1,0 +1,19 @@
+{
+  "cluster_id": 1,
+  "segment_name": "VIP / B2B Loyal",
+  "description": "Pelanggan bernilai tertinggi dengan frekuensi repeat order sangat tinggi, belanja jutaan Rupiah, dan transaksi terbaru aktif.",
+  "recommended_action": "Berikan skema harga grosir bertingkat, jalur prioritas antrean cetak, termin pembayaran fleksibel, dan PIC WhatsApp khusus.",
+  "input_features": {
+    "recency_days": 14,
+    "frequency": 8,
+    "monetary_idr": 1850000.0
+  },
+  "distance_to_centroid": 0.8277,
+  "all_cluster_distances": {
+    "cluster_0": 3.9409,
+    "cluster_1": 0.8277,
+    "cluster_2": 2.2772,
+    "cluster_3": 4.2257
+  },
+  "model_version": "1.0.0"
+}
