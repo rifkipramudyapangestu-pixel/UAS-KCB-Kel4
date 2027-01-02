@@ -2,7 +2,7 @@
 
 - **PIC QA Testing:** Dea Ameliana Saputri (`250215011`) — *Role 4A: Business Analyst & QA Testing Lead*
 - **Branch:** `feat/tests-qa`
-- **Tanggal Pengujian:** 30 Desember 2026
+- **Tanggal Pengujian:** 30 Desember 2026 *(Pembaruan bukti visual 4/4 endpoint: 2 Januari 2027)*
 - **Lingkungan Pengujian:** Windows, Python `3.10.6` (`.venv`), `pytest 9.2.0`, `fastapi 0.162.5`, `pydantic 2.14.4`, `httpx 0.29.0`
 - **Acuan Kontrak:** [PRD Bab 5.4 & 5.5](PRD_UAS_KCB_Customer_Segmentation.md), [sample_request.json](../examples/sample_request.json), [sample_response.json](../examples/sample_response.json)
 
@@ -57,7 +57,7 @@ tests/test_api.py::test_predict_latency_under_200ms PASSED               [100%]
 ======================= 15 passed, 7 warnings in 14.75s =======================
 ```
 
-> **Catatan QA tentang Warning:** 5 dari 7 warning berasal dari `InconsistentVersionWarning` karena `models/segmentation_pipeline.joblib` diekspor pada `scikit-learn 1.10.0` (Python >= 3.11), sedangkan laptop QA ini menggunakan Python `3.10.6` (`scikit-learn 1.7.2`). Seluruh angka prediksi dan jarak centroid terverifikasi **100% identik** dengan `examples/sample_response.json`. Untuk presentasi/live demo, gunakan environment Python >= 3.11 sesuai `requirements.txt` agar tidak muncul warning versi.
+> **Catatan QA tentang Warning & Pembaruan Log Python >= 3.11:** 5 dari 7 warning berasal dari `InconsistentVersionWarning` karena `models/segmentation_pipeline.joblib` diekspor pada `scikit-learn 1.10.0` (Python >= 3.11), sedangkan laptop QA ini menggunakan Python `3.10.6` (`scikit-learn 1.7.2`). Seluruh angka prediksi dan jarak centroid terverifikasi **100% identik** dengan `examples/sample_response.json`. Untuk presentasi/live demo dan pembaruan log final bersih (**0 warning**), jalankan `.\.venv\Scripts\pytest.exe -v` pada environment Python >= 3.11 (`scikit-learn 1.10.0`) sesuai `requirements.txt` lalu ganti blok log di atas dengan output aktualnya.
 
 ---
 
@@ -173,7 +173,7 @@ Seluruh kasus negatif lain (`monetary_idr: 0`, `frequency: 0`, `recency_days: -1
 
 ## 4. Bukti Screenshot Pengujian Swagger UI (`http://127.0.0.1:8000/docs`)
 
-Pengujian manual dilakukan langsung melalui dokumentasi interaktif Swagger UI (`http://127.0.0.1:8000/docs`) dengan server lokal `uvicorn api.main:app`:
+Pengujian manual dilakukan langsung melalui dokumentasi interaktif Swagger UI (`http://127.0.0.1:8000/docs`) dengan server lokal `uvicorn api.main:app`, mencakup seluruh **4/4 endpoint** (`/health`, `/model-info`, `/predict`, `/predict/batch`) serta skenario validasi error `422`:
 
 | No | File Bukti Screenshot | Skenario & Hasil Terverifikasi |
 | :-: | :--- | :--- |
@@ -181,6 +181,7 @@ Pengujian manual dilakukan langsung melalui dokumentasi interaktif Swagger UI (`
 | 2 | `docs/screenshots/02_predict_vip_200.jpg` | `POST /predict` (profil VIP: R=14, F=8, M=1.850.000) → HTTP `200 OK`, `cluster_id: 1` (`VIP / B2B Loyal`) |
 | 3 | `docs/screenshots/03_predict_batch_200.jpg` | `POST /predict/batch` (4 pelanggan sekaligus) → HTTP `200 OK`, `count: 4` |
 | 4 | `docs/screenshots/04_predict_invalid_422.jpg` | `POST /predict` (input tidak valid `monetary_idr: -5000`) → HTTP `422 Unprocessable Entity` |
+| 5 | `docs/screenshots/05_model_info_200.jpg` | `GET /model-info` → HTTP `200 OK`, mengembalikan metadata model, metrik evaluasi (`Silhouette 0.3493`, `DBI 0.9264`, `CH 1503.59`, `PCA 2D 89.83%`), dan profil 4 segmen klaster |
 
 ### 4.1 `GET /health` (`200 OK`)
 ![Swagger Overview & Health](screenshots/01_swagger_overview_health.jpg)
@@ -193,3 +194,6 @@ Pengujian manual dilakukan langsung melalui dokumentasi interaktif Swagger UI (`
 
 ### 4.4 `POST /predict` — Validasi Input Negatif (`422 Unprocessable Entity`)
 ![POST /predict Invalid 422](screenshots/04_predict_invalid_422.jpg)
+
+### 4.5 `GET /model-info` — Metadata Model & 4 Segmen (`200 OK`)
+![GET /model-info 200 OK](screenshots/05_model_info_200.jpg)
