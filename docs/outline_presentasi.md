@@ -57,7 +57,7 @@
 - Diagram alur end-to-end (`Notebook 02` → `segmentation_pipeline.joblib` + `model_metadata.json` → FastAPI `lifespan` singleton → validasi Pydantic → 4 endpoint JSON `/health`, `/model-info`, `/predict`, `/predict/batch`).
 
 ### Slide 10 — Bukti Pengujian Otomatis (`pytest` 15/15 PASS) & Swagger UI *(Dea — 1,0 menit)*
-- Screenshot asli Swagger UI (`GET /health` & `POST /predict` VIP) + ringkasan QA: **15/15 PASSED (100%)**, 6/6 negative test → `HTTP 422`, latensi `/predict` **~5–7 ms** (`4,9–5,8 ms` uji warm Dea; rata-rata `7,20 ms` uji Rifki; jauh di bawah `< 200 ms`).
+- Grid 2×2 screenshot **4/4 endpoint Swagger UI terverifikasi** (`GET /health`, `GET /model-info`, `POST /predict` VIP dari PNG Hazel + `POST /predict/batch` tereksekusi dari Dea) + ringkasan QA: **15/15 PASSED (100%)**, 6/6 negative test → `HTTP 422`, latensi `/predict` **~5–7 ms** (`4,9–5,8 ms` uji warm Dea; rata-rata `7,20 ms` uji Rifki; jauh di bawah `< 200 ms`).
 
 ### Slide 11 — Skenario LIVE DEMO Swagger UI (`http://127.0.0.1:8000/docs`) *(Hazel — 2,0 menit)*
 1. Jalankan server dari laptop ber-**Python >= 3.11** (bebas *version warning*): `uvicorn api.main:app --reload --host 127.0.0.1 --port 8000`
